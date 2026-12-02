@@ -1,25 +1,35 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T17:53:31Z",
+    "generated_at": "2026-12-02T17:55:07Z",
     "window": {
       "start": "2026-12-03",
       "end": "2026-12-09",
-      "days": 7
+      "days": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09"
+      ]
     },
     "anchor_date": "2026-12-02",
     "site_timezones": {
-      "New England": "America/New_York",
+      "Auburn": "America/New_York",
+      "Chestnut Hill": "America/New_York",
       "Stone Mountain": "America/New_York",
       "Marietta": "America/New_York",
       "Morrow": "America/New_York",
       "Larchmont": "America/New_York",
-      "South Charlotte": "America/New_York",
-      "West Nashville": "America/Chicago",
+      "Charlotte": "America/New_York",
+      "Nashville": "America/Chicago",
       "Dallas": "America/Chicago",
       "San Jose": "America/Los_Angeles",
       "Richmond": "America/Los_Angeles",
       "El Monte": "America/Los_Angeles"
     },
+    "redshift_current_date": "2026-12-02",
     "assembled_site_ids": {
       "Auburn": "93dd7580-1b1f-431b-afdc-f8f6b90de7d3",
       "Chestnut Hill": "b3b6e1f9-abfc-4577-9fc9-d4d49a186ba1",
@@ -54,23 +64,40 @@
       "West Nashville"
     ],
     "bucket_mapping": {
-      "Ops Specialist": "opsSpec",
-      "Member Experience": "mcMea",
-      "MEA Case Management": "mcMea",
-      "Member Concierge Off-site Hub 1": "mcMea",
-      "Overtime FOH": "mcMea",
-      "FLP": "flp",
-      "Ops Tech A": "techA",
-      "Ops Tech B": "techB",
-      "Ops Tech C": "techC",
-      "BOH Coordinator": "other",
-      "BOH Manager": "other",
-      "FOH Coordinator": "other",
-      "FOH Manager": "other",
-      "Fulfillment/Delivery": "other",
-      "On Flex Coordinator": "other",
-      "Parts and Service": "other",
-      "Site Lead": "other"
+      "buckets": {
+        "Ops Specialist": "opsSpec",
+        "Member Experience": "mcMea",
+        "MEA Case Management": "mcMea",
+        "Member Concierge Off-site Hub 1": "mcMea",
+        "Overtime FOH": "mcMea",
+        "FLP": "flp",
+        "Ops Tech A": "techA",
+        "Ops Tech B": "techB",
+        "Ops Tech C": "techC"
+      },
+      "timeOff": [
+        "Floating Holiday",
+        "Leave [Unpaid]",
+        "Personal Day",
+        "Sick",
+        "Vacation",
+        "Voluntary Time Off",
+        "Voluntary [Unpaid]"
+      ],
+      "nonTask": [
+        "Meeting",
+        "Training"
+      ],
+      "otherCoverage": [
+        "BOH Coordinator",
+        "BOH Manager",
+        "FOH Coordinator",
+        "FOH Manager",
+        "Fulfillment/Delivery",
+        "On Flex Coordinator",
+        "Parts and Service",
+        "Site Lead"
+      ]
     },
     "excluded_from_supply": [
       "Break (Ops)",
@@ -7115,48 +7142,72 @@
     },
     "infleets": {
       "targets_month": "2026-12",
-      "markets": {
-        "ATL": 800,
-        "BOS": 252,
-        "NY": 200,
-        "BNA": 30,
-        "CLT": 150,
-        "SJC": 720,
-        "DFW": 350,
-        "LA": 250
-      },
-      "excluded_markets": {
-        "IAH": 300
-      },
-      "splits": {
-        "ATL": {
-          "Stone Mountain": 0.7,
-          "Morrow": 0.15,
-          "Marietta": 0.15
+      "markets": [
+        {
+          "code": "ATL",
+          "target": 800,
+          "shares": {
+            "Stone Mountain": 0.7,
+            "Morrow": 0.15,
+            "Marietta": 0.15
+          }
         },
-        "BOS": {
-          "New England": 1.0
+        {
+          "code": "BOS",
+          "target": 252,
+          "shares": {
+            "New England": 1.0
+          }
         },
-        "NY": {
-          "Larchmont": 1.0
+        {
+          "code": "NY",
+          "target": 200,
+          "shares": {
+            "Larchmont": 1.0
+          }
         },
-        "BNA": {
-          "West Nashville": 1.0
+        {
+          "code": "BNA",
+          "target": 30,
+          "shares": {
+            "West Nashville": 1.0
+          }
         },
-        "CLT": {
-          "South Charlotte": 1.0
+        {
+          "code": "CLT",
+          "target": 150,
+          "shares": {
+            "South Charlotte": 1.0
+          }
         },
-        "SJC": {
-          "San Jose": 0.8,
-          "Richmond": 0.2
+        {
+          "code": "SJC",
+          "target": 720,
+          "shares": {
+            "San Jose": 0.8,
+            "Richmond": 0.2
+          }
         },
-        "DFW": {
-          "Dallas": 1.0
+        {
+          "code": "DFW",
+          "target": 350,
+          "shares": {
+            "Dallas": 1.0
+          }
         },
-        "LA": {
-          "El Monte": 1.0
+        {
+          "code": "LA",
+          "target": 250,
+          "shares": {
+            "El Monte": 1.0
+          }
+        },
+        {
+          "code": "IAH",
+          "target": 300,
+          "shares": {}
         }
-      },
+      ],
       "perSite": {
         "New England": 8.129,
         "Stone Mountain": 18.0645,
