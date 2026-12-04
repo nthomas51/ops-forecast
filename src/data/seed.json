@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T13:52:01Z",
+  "generated_at": "2026-12-04T17:50:46+00:00",
   "window": {
    "start": "2026-12-05",
    "end": "2026-12-11",
@@ -119,33 +119,35 @@
    "Activity type names with stray whitespace (trimmed before matching): 'Parts and Service '",
    "Unrecognised type_name 'Vehicle Cleaner' -> bucket 'other', 245.5h in window",
    "Unrecognised type_name 'Service Manager' -> bucket 'other', 234.0h in window",
+   "Unrecognised type_name 'Training (Ops)' -> bucket 'other', 43.8h in window",
    "Unrecognised type_name 'Leave [Paid]' -> bucket 'other', 43.2h in window [looks like time off - inflates 'other' coverage until the lists are updated]",
    "Unrecognised type_name 'Service Coordinator' -> bucket 'other', 40.0h in window",
    "Unrecognised type_name 'R&P Outbound' -> bucket 'other', 37.5h in window",
+   "Unrecognised type_name 'Inventory Scan' -> bucket 'other', 27.0h in window",
    "Unrecognised type_name 'Break' -> bucket 'other', 7.0h in window",
-   "Unrecognised type_name 'Lunch \ud83c\udf54' -> bucket 'other', 5.0h in window",
+   "Unrecognised type_name 'Lunch 🍔' -> bucket 'other', 5.0h in window",
    "Unrecognised type_name 'Coaching (Ops)' -> bucket 'other', 2.0h in window",
+   "Unmapped su codes in orders: 2 record(s) skipped - OTHER@2026-12-02=1, OTHER@2026-12-03=1",
    "No flexcar.service_capacities rows for the whole window (emitted null, not zero): El Monte",
-   "orderCapacity.delivery is null for El Monte (not configured on any contributing lot)",
-   "orderCapacity.service is null for El Monte (not configured on any contributing lot)",
    "orderCapacity.delivery for New England is a PARTIAL total - null on: Chestnut Hill - 199 Boylston St",
    "orderCapacity.service for New England is a PARTIAL total - null on: Chestnut Hill - 199 Boylston St",
    "orderCapacity.delivery is null for San Jose (not configured on any contributing lot)",
-   "Repossession cases skipped (lot not foldable to a modelled market): no-lot (3); Seaport - 525 E St (1); ABG Fort Lauderdale 1 (1); 0 Crossings Blvd (1) - 6 of 1340 cases",
+   "orderCapacity.delivery is null for El Monte (not configured on any contributing lot)",
+   "orderCapacity.service is null for El Monte (not configured on any contributing lot)",
+   "Repossession cases skipped (lot not foldable to a modelled market): no-lot (3); Seaport - 525 E St (1); ABG Fort Lauderdale 1 (1); 0 Crossings Blvd (1) - 6 of 1352 cases",
+   "Infleet target BNA: the December cell reads 'new' (text, not a number) - carried the previous month's figure (30) forward; no value guessed.",
    "config.infleets.targets_month re-stamped 2026-10 -> 2026-12; targets refreshed from the Target Forecast CSV (not the /edit view).",
-   "Infleet target ATL: 450 -> 800 [row 16 (adjusted); row 2 reads 450]",
+   "Infleet target ATL: 450 -> 800 [adjusted row supercedes the market row, which reads 450]",
    "Infleet target BOS: 210 -> 252",
-   "Infleet target CLT: 100 -> 150 [row 14 (adjusted); row 6 reads 100]",
+   "Infleet target CLT: 100 -> 150 [adjusted row supercedes the market row, which reads 100]",
    "Infleet target SJC: 362 -> 720",
    "Infleet target DFW: 250 -> 350",
    "Infleet target IAH: 200 -> 300",
-   "Infleet target BNA: the December cell reads 'new' (text, not a number) - carried the previous month's figure (30) forward; no value guessed.",
    "Infleet market IAH (300) excluded by design: no dashboard site.",
-   "Open item: the ATL 450-vs-higher-scenario question. The adjusted row 16 now reads 800 for December and supercedes row 2's 450 by rule, a +78% step up.",
+   "Open item: the ATL 450-vs-higher-scenario question. The adjusted row 16 reads 800 for December and supercedes row 2's 450 by rule.",
    "Open item: the Morrow/Marietta 15/15 ATL split is an assumption, not a stated rule.",
-   "Unmapped su codes in orders: 2 record(s) skipped - OTHER@2026-12-02=1, OTHER@2026-12-03=1",
-   "Canary (on-flex mirror, bookings only - minutes are not comparable between maintenance_bookings and capacity_bookings): network 457 vs 452 capacity rows, 1.09% short. Sites short 3+ bookings: Marietta short 3 (116 vs 113)",
-   "Canary (unassigned mirror, bookings and minutes both comparable): mirror agrees at all sites."
+   "Canary (on-flex mirror, bookings only - minutes are not comparable between maintenance_bookings and capacity_bookings): network 474 vs 469 capacity rows, 1.05% short. Sites: Marietta short 3 (120 vs 117)",
+   "Canary (unassigned mirror, bookings and minutes both comparable): network 68 vs 71 capacity rows, -4.41% short. "
   ]
  },
  "staffing": {
@@ -162,13 +164,13 @@
     },
     "byType": {
      "BOH Coordinator": 42.5,
-     "Ops Specialist": 64.0,
+     "FOH Coordinator": 7.5,
      "Member Experience": 56.5,
-     "Parts and Service": 8.0,
-     "Ops Tech C": 24.0,
-     "Ops Tech B": 24.0,
+     "Ops Specialist": 64.0,
      "Ops Tech A": 8.0,
-     "FOH Coordinator": 7.5
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 24.0,
+     "Parts and Service": 8.0
     }
    },
    "2026-12-06": {
@@ -183,16 +185,16 @@
     },
     "byType": {
      "BOH Coordinator": 25.5,
-     "Ops Specialist": 56.0,
-     "Parts and Service": 8.0,
-     "Service Manager": 8.5,
-     "Ops Tech B": 24.0,
-     "Ops Tech A": 8.0,
-     "Ops Tech C": 39.5,
-     "Member Experience": 56.5,
-     "MEA Case Management": 8.0,
+     "FOH Coordinator": 7.5,
      "FOH Manager": 8.0,
-     "FOH Coordinator": 7.5
+     "MEA Case Management": 8.0,
+     "Member Experience": 56.5,
+     "Ops Specialist": 56.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 39.5,
+     "Parts and Service": 8.0,
+     "Service Manager": 8.5
     }
    },
    "2026-12-07": {
@@ -207,15 +209,15 @@
     },
     "byType": {
      "BOH Coordinator": 34.0,
-     "Ops Specialist": 72.0,
-     "Member Experience": 39.0,
-     "Parts and Service": 16.0,
-     "Service Manager": 17.0,
-     "Ops Tech B": 24.0,
-     "Ops Tech A": 16.0,
-     "Ops Tech C": 39.5,
+     "FOH Coordinator": 7.5,
      "MEA Case Management": 8.0,
-     "FOH Coordinator": 7.5
+     "Member Experience": 39.0,
+     "Ops Specialist": 72.0,
+     "Ops Tech A": 16.0,
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 39.5,
+     "Parts and Service": 16.0,
+     "Service Manager": 17.0
     }
    },
    "2026-12-08": {
@@ -230,15 +232,15 @@
     },
     "byType": {
      "BOH Coordinator": 34.0,
-     "Ops Specialist": 64.0,
-     "Member Experience": 55.0,
-     "Parts and Service": 24.0,
-     "Ops Tech B": 24.0,
-     "Ops Tech A": 24.0,
-     "Ops Tech C": 42.75,
+     "FOH Coordinator": 7.5,
      "MEA Case Management": 8.0,
-     "Service Manager": 8.5,
-     "FOH Coordinator": 7.5
+     "Member Experience": 55.0,
+     "Ops Specialist": 64.0,
+     "Ops Tech A": 24.0,
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 42.75,
+     "Parts and Service": 24.0,
+     "Service Manager": 8.5
     }
    },
    "2026-12-09": {
@@ -253,13 +255,13 @@
     },
     "byType": {
      "BOH Coordinator": 34.0,
-     "Ops Specialist": 64.0,
-     "Parts and Service": 24.0,
-     "Ops Tech B": 32.0,
-     "Ops Tech A": 24.0,
-     "Ops Tech C": 24.0,
-     "Member Experience": 54.5,
      "FOH Manager": 8.0,
+     "Member Experience": 54.5,
+     "Ops Specialist": 64.0,
+     "Ops Tech A": 24.0,
+     "Ops Tech B": 32.0,
+     "Ops Tech C": 24.0,
+     "Parts and Service": 24.0,
      "Service Manager": 8.5
     }
    },
@@ -275,15 +277,15 @@
     },
     "byType": {
      "BOH Coordinator": 42.5,
-     "Ops Specialist": 80.0,
-     "Member Experience": 54.5,
-     "Parts and Service": 24.0,
-     "Service Manager": 17.0,
-     "Ops Tech B": 40.0,
-     "Ops Tech A": 24.0,
-     "Ops Tech C": 45.5,
+     "FOH Manager": 8.0,
      "MEA Case Management": 8.0,
-     "FOH Manager": 8.0
+     "Member Experience": 54.5,
+     "Ops Specialist": 80.0,
+     "Ops Tech A": 24.0,
+     "Ops Tech B": 40.0,
+     "Ops Tech C": 45.5,
+     "Parts and Service": 24.0,
+     "Service Manager": 17.0
     }
    },
    "2026-12-11": {
@@ -298,47 +300,48 @@
     },
     "byType": {
      "BOH Coordinator": 42.5,
-     "Ops Specialist": 64.0,
-     "Member Experience": 48.0,
-     "Parts and Service": 16.0,
-     "Service Manager": 17.0,
-     "Ops Tech C": 31.5,
-     "Ops Tech B": 24.0,
-     "Ops Tech A": 16.0,
-     "MEA Case Management": 8.0,
+     "FOH Coordinator": 7.5,
      "FOH Manager": 8.0,
-     "FOH Coordinator": 7.5
+     "MEA Case Management": 8.0,
+     "Member Experience": 48.0,
+     "Ops Specialist": 64.0,
+     "Ops Tech A": 16.0,
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 31.5,
+     "Parts and Service": 16.0,
+     "Service Manager": 17.0
     }
    }
   },
   "Stone Mountain": {
    "2026-12-05": {
     "byBucket": {
-     "opsSpec": 56.0,
+     "opsSpec": 48.0,
      "mcMea": 45.0,
      "flp": 8.25,
      "techA": 0.0,
      "techB": 24.0,
      "techC": 96.0,
-     "other": 41.0
+     "other": 49.75
     },
     "byType": {
-     "Ops Specialist": 56.0,
-     "Vehicle Cleaner": 16.0,
-     "Parts and Service": 8.0,
      "BOH Manager": 8.5,
+     "FLP": 8.25,
+     "Leave [Paid]": 8.5,
+     "MEA Case Management": 8.0,
+     "Member Experience": 37.0,
+     "Ops Specialist": 48.0,
      "Ops Tech B": 24.0,
      "Ops Tech C": 96.0,
-     "FLP": 8.25,
-     "Member Experience": 37.0,
-     "MEA Case Management": 8.0,
-     "Leave [Paid]": 8.5
+     "Parts and Service": 8.0,
+     "Training (Ops)": 8.75,
+     "Vehicle Cleaner": 16.0
     }
    },
    "2026-12-06": {
     "byBucket": {
      "opsSpec": 56.0,
-     "mcMea": 28.0,
+     "mcMea": 29.0,
      "flp": 8.25,
      "techA": 0.0,
      "techB": 16.0,
@@ -346,15 +349,15 @@
      "other": 32.0
     },
     "byType": {
-     "On Flex Coordinator": 7.5,
-     "Vehicle Cleaner": 8.0,
-     "Ops Specialist": 56.0,
-     "Parts and Service": 8.0,
      "BOH Manager": 8.5,
+     "FLP": 8.25,
+     "Member Experience": 29.0,
+     "On Flex Coordinator": 7.5,
+     "Ops Specialist": 56.0,
      "Ops Tech B": 16.0,
      "Ops Tech C": 72.0,
-     "FLP": 8.25,
-     "Member Experience": 28.0
+     "Parts and Service": 8.0,
+     "Vehicle Cleaner": 8.0
     }
    },
    "2026-12-07": {
@@ -369,115 +372,120 @@
     },
     "byType": {
      "BOH Coordinator": 16.25,
+     "BOH Manager": 9.0,
+     "FOH Manager": 8.0,
+     "Member Experience": 52.75,
      "On Flex Coordinator": 7.5,
-     "Vehicle Cleaner": 8.0,
      "Ops Specialist": 56.0,
-     "Parts and Service": 8.0,
+     "Ops Tech A": 32.0,
      "Ops Tech B": 32.0,
      "Ops Tech C": 128.0,
-     "BOH Manager": 9.0,
-     "Ops Tech A": 32.0,
-     "Member Experience": 52.75,
-     "FOH Manager": 8.0
+     "Parts and Service": 8.0,
+     "Vehicle Cleaner": 8.0
     }
    },
    "2026-12-08": {
     "byBucket": {
-     "opsSpec": 120.0,
+     "opsSpec": 112.0,
      "mcMea": 59.5,
      "flp": 0.0,
      "techA": 32.0,
      "techB": 40.0,
      "techC": 88.0,
-     "other": 91.75
+     "other": 100.5
     },
     "byType": {
      "BOH Coordinator": 24.5,
-     "On Flex Coordinator": 9.0,
-     "Ops Specialist": 120.0,
-     "Vehicle Cleaner": 8.0,
-     "Parts and Service": 24.0,
-     "Ops Tech B": 40.0,
      "BOH Manager": 9.0,
-     "Ops Tech C": 88.0,
-     "Ops Tech A": 32.0,
-     "Member Experience": 51.5,
+     "FOH Manager": 8.0,
      "Leave [Paid]": 9.25,
      "MEA Case Management": 8.0,
-     "FOH Manager": 8.0
+     "Member Experience": 51.5,
+     "On Flex Coordinator": 9.0,
+     "Ops Specialist": 112.0,
+     "Ops Tech A": 32.0,
+     "Ops Tech B": 40.0,
+     "Ops Tech C": 88.0,
+     "Parts and Service": 24.0,
+     "Training (Ops)": 8.75,
+     "Vehicle Cleaner": 8.0
     }
    },
    "2026-12-09": {
     "byBucket": {
-     "opsSpec": 120.0,
-     "mcMea": 43.25,
+     "opsSpec": 88.0,
+     "mcMea": 34.75,
      "flp": 0.0,
      "techA": 32.0,
      "techB": 36.0,
      "techC": 144.0,
-     "other": 94.25
+     "other": 130.0
     },
     "byType": {
      "BOH Coordinator": 24.5,
+     "BOH Manager": 9.0,
+     "FOH Manager": 7.25,
+     "Inventory Scan": 27.0,
+     "Leave [Paid]": 8.5,
+     "Member Experience": 34.75,
      "On Flex Coordinator": 7.5,
-     "Ops Specialist": 120.0,
-     "Vehicle Cleaner": 13.5,
-     "Parts and Service": 24.0,
+     "Ops Specialist": 88.0,
+     "Ops Tech A": 32.0,
      "Ops Tech B": 36.0,
      "Ops Tech C": 144.0,
-     "BOH Manager": 9.0,
-     "Ops Tech A": 32.0,
-     "Member Experience": 43.25,
-     "Leave [Paid]": 8.5,
-     "FOH Manager": 7.25
+     "Parts and Service": 24.0,
+     "Training (Ops)": 8.75,
+     "Vehicle Cleaner": 13.5
     }
    },
    "2026-12-10": {
     "byBucket": {
-     "opsSpec": 120.0,
-     "mcMea": 34.0,
+     "opsSpec": 112.0,
+     "mcMea": 37.25,
      "flp": 0.0,
      "techA": 32.0,
      "techB": 24.0,
      "techC": 112.0,
-     "other": 89.5
+     "other": 98.25
     },
     "byType": {
      "BOH Coordinator": 24.5,
-     "On Flex Coordinator": 7.5,
-     "Ops Specialist": 120.0,
-     "Vehicle Cleaner": 16.0,
-     "Parts and Service": 24.0,
      "BOH Manager": 9.0,
-     "Ops Tech C": 112.0,
-     "Ops Tech B": 24.0,
+     "Leave [Paid]": 8.5,
+     "Member Experience": 37.25,
+     "On Flex Coordinator": 7.5,
+     "Ops Specialist": 112.0,
      "Ops Tech A": 32.0,
-     "Member Experience": 34.0,
-     "Leave [Paid]": 8.5
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 112.0,
+     "Parts and Service": 24.0,
+     "Training (Ops)": 8.75,
+     "Vehicle Cleaner": 16.0
     }
    },
    "2026-12-11": {
     "byBucket": {
-     "opsSpec": 64.0,
+     "opsSpec": 56.0,
      "mcMea": 36.5,
      "flp": 0.0,
      "techA": 32.0,
      "techB": 24.0,
      "techC": 152.0,
-     "other": 73.75
+     "other": 82.5
     },
     "byType": {
      "BOH Coordinator": 16.25,
-     "Ops Specialist": 64.0,
-     "Vehicle Cleaner": 16.0,
-     "Parts and Service": 16.0,
+     "BOH Manager": 9.0,
+     "FOH Manager": 8.0,
+     "Leave [Paid]": 8.5,
+     "Member Experience": 36.5,
+     "Ops Specialist": 56.0,
+     "Ops Tech A": 32.0,
      "Ops Tech B": 24.0,
      "Ops Tech C": 152.0,
-     "BOH Manager": 9.0,
-     "Ops Tech A": 32.0,
-     "Member Experience": 36.5,
-     "Leave [Paid]": 8.5,
-     "FOH Manager": 8.0
+     "Parts and Service": 16.0,
+     "Training (Ops)": 8.75,
+     "Vehicle Cleaner": 16.0
     }
    }
   },
@@ -493,16 +501,16 @@
      "other": 60.5
     },
     "byType": {
+     "BOH Manager": 9.75,
+     "FOH Manager": 10.25,
+     "Member Experience": 36.25,
      "On Flex Coordinator": 8.5,
      "Ops Specialist": 24.0,
-     "Parts and Service": 8.0,
      "Ops Tech A": 8.0,
      "Ops Tech B": 8.0,
      "Ops Tech C": 17.0,
-     "Vehicle Cleaner": 24.0,
-     "Member Experience": 36.25,
-     "FOH Manager": 10.25,
-     "BOH Manager": 9.75
+     "Parts and Service": 8.0,
+     "Vehicle Cleaner": 24.0
     }
    },
    "2026-12-06": {
@@ -517,14 +525,14 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Ops Specialist": 16.0,
-     "Parts and Service": 8.0,
-     "Ops Tech A": 8.0,
-     "Ops Tech C": 33.5,
-     "Ops Tech B": 8.0,
-     "Vehicle Cleaner": 24.0,
+     "MEA Case Management": 4.0,
      "Member Experience": 30.5,
-     "MEA Case Management": 4.0
+     "Ops Specialist": 16.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech B": 8.0,
+     "Ops Tech C": 33.5,
+     "Parts and Service": 8.0,
+     "Vehicle Cleaner": 24.0
     }
    },
    "2026-12-07": {
@@ -539,14 +547,14 @@
     },
     "byType": {
      "BOH Coordinator": 25.0,
-     "Ops Specialist": 16.0,
-     "Parts and Service": 8.0,
-     "Ops Tech B": 16.5,
-     "Ops Tech A": 8.0,
-     "Ops Tech C": 25.0,
-     "Vehicle Cleaner": 24.0,
+     "MEA Case Management": 3.0,
      "Member Experience": 30.5,
-     "MEA Case Management": 3.0
+     "Ops Specialist": 16.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech B": 16.5,
+     "Ops Tech C": 25.0,
+     "Parts and Service": 8.0,
+     "Vehicle Cleaner": 24.0
     }
    },
    "2026-12-08": {
@@ -560,17 +568,17 @@
      "other": 73.5
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 25.0,
-     "Ops Specialist": 40.0,
-     "Parts and Service": 16.0,
-     "Ops Tech B": 24.5,
-     "Ops Tech A": 16.0,
-     "Ops Tech C": 33.5,
-     "Vehicle Cleaner": 16.0,
-     "Member Experience": 47.0,
+     "BOH Manager": 8.0,
      "MEA Case Management": 4.0,
-     "BOH Manager": 8.0
+     "Member Experience": 47.0,
+     "On Flex Coordinator": 8.5,
+     "Ops Specialist": 40.0,
+     "Ops Tech A": 16.0,
+     "Ops Tech B": 24.5,
+     "Ops Tech C": 33.5,
+     "Parts and Service": 16.0,
+     "Vehicle Cleaner": 16.0
     }
    },
    "2026-12-09": {
@@ -584,17 +592,17 @@
      "other": 81.5
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 25.0,
-     "Ops Specialist": 40.0,
-     "Parts and Service": 16.0,
-     "Ops Tech B": 24.0,
-     "Ops Tech A": 16.0,
-     "Ops Tech C": 16.5,
-     "Vehicle Cleaner": 24.0,
-     "Member Experience": 38.5,
+     "BOH Manager": 8.0,
      "MEA Case Management": 3.0,
-     "BOH Manager": 8.0
+     "Member Experience": 38.5,
+     "On Flex Coordinator": 8.5,
+     "Ops Specialist": 40.0,
+     "Ops Tech A": 16.0,
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 16.5,
+     "Parts and Service": 16.0,
+     "Vehicle Cleaner": 24.0
     }
    },
    "2026-12-10": {
@@ -608,17 +616,17 @@
      "other": 81.5
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 25.0,
-     "Ops Specialist": 39.5,
-     "Parts and Service": 16.0,
-     "Ops Tech B": 24.0,
-     "Ops Tech A": 16.0,
-     "Ops Tech C": 25.0,
-     "Vehicle Cleaner": 24.0,
-     "Member Experience": 30.0,
+     "BOH Manager": 8.0,
      "MEA Case Management": 2.5,
-     "BOH Manager": 8.0
+     "Member Experience": 30.0,
+     "On Flex Coordinator": 8.5,
+     "Ops Specialist": 39.5,
+     "Ops Tech A": 16.0,
+     "Ops Tech B": 24.0,
+     "Ops Tech C": 25.0,
+     "Parts and Service": 16.0,
+     "Vehicle Cleaner": 24.0
     }
    },
    "2026-12-11": {
@@ -632,16 +640,16 @@
      "other": 57.0
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 8.5,
-     "Ops Specialist": 24.0,
-     "Parts and Service": 8.0,
-     "Ops Tech B": 16.5,
-     "Ops Tech A": 8.0,
-     "Ops Tech C": 17.0,
-     "Vehicle Cleaner": 24.0,
+     "BOH Manager": 8.0,
      "Member Experience": 25.0,
-     "BOH Manager": 8.0
+     "On Flex Coordinator": 8.5,
+     "Ops Specialist": 24.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech B": 16.5,
+     "Ops Tech C": 17.0,
+     "Parts and Service": 8.0,
+     "Vehicle Cleaner": 24.0
     }
    }
   },
@@ -657,13 +665,13 @@
      "other": 17.5
     },
     "byType": {
-     "Ops Specialist": 24.0,
-     "Ops Tech C": 24.0,
-     "Parts and Service": 8.0,
-     "Ops Tech B": 8.0,
-     "Member Experience": 28.0,
+     "FOH Manager": 9.5,
      "MEA Case Management": 1.0,
-     "FOH Manager": 9.5
+     "Member Experience": 28.0,
+     "Ops Specialist": 24.0,
+     "Ops Tech B": 8.0,
+     "Ops Tech C": 24.0,
+     "Parts and Service": 8.0
     }
    },
    "2026-12-06": {
@@ -677,12 +685,12 @@
      "other": 26.0
     },
     "byType": {
-     "Ops Specialist": 41.5,
-     "Parts and Service": 8.0,
-     "Ops Tech C": 32.0,
-     "Service Coordinator": 8.0,
+     "BOH Manager": 10.0,
      "Member Experience": 21.0,
-     "BOH Manager": 10.0
+     "Ops Specialist": 41.5,
+     "Ops Tech C": 32.0,
+     "Parts and Service": 8.0,
+     "Service Coordinator": 8.0
     }
    },
    "2026-12-07": {
@@ -696,14 +704,14 @@
      "other": 26.5
     },
     "byType": {
+     "BOH Manager": 10.0,
+     "Member Experience": 28.5,
      "On Flex Coordinator": 8.5,
      "Ops Specialist": 67.0,
-     "Parts and Service": 8.0,
      "Ops Tech A": 8.0,
-     "Ops Tech C": 32.0,
      "Ops Tech B": 8.0,
-     "Member Experience": 28.5,
-     "BOH Manager": 10.0
+     "Ops Tech C": 32.0,
+     "Parts and Service": 8.0
     }
    },
    "2026-12-08": {
@@ -717,17 +725,17 @@
      "other": 52.5
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 8.5,
+     "BOH Manager": 10.0,
+     "FOH Manager": 9.5,
+     "Member Experience": 21.5,
+     "On Flex Coordinator": 8.5,
      "Ops Specialist": 67.0,
-     "Ops Tech C": 32.0,
-     "Parts and Service": 8.0,
      "Ops Tech A": 8.0,
      "Ops Tech B": 16.0,
-     "Service Coordinator": 8.0,
-     "Member Experience": 21.5,
-     "FOH Manager": 9.5,
-     "BOH Manager": 10.0
+     "Ops Tech C": 32.0,
+     "Parts and Service": 8.0,
+     "Service Coordinator": 8.0
     }
    },
    "2026-12-09": {
@@ -741,16 +749,16 @@
      "other": 44.5
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 8.5,
+     "BOH Manager": 10.0,
+     "FOH Manager": 9.5,
+     "Member Experience": 14.0,
+     "On Flex Coordinator": 8.5,
      "Ops Specialist": 59.0,
-     "Ops Tech C": 24.0,
      "Ops Tech A": 8.0,
      "Ops Tech B": 16.0,
-     "Service Coordinator": 8.0,
-     "Member Experience": 14.0,
-     "FOH Manager": 9.5,
-     "BOH Manager": 10.0
+     "Ops Tech C": 24.0,
+     "Service Coordinator": 8.0
     }
    },
    "2026-12-10": {
@@ -764,16 +772,16 @@
      "other": 44.5
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 8.5,
+     "BOH Manager": 10.0,
+     "FOH Manager": 9.5,
+     "Member Experience": 14.5,
+     "On Flex Coordinator": 8.5,
      "Ops Specialist": 67.0,
-     "Ops Tech C": 32.0,
      "Ops Tech A": 8.0,
      "Ops Tech B": 16.0,
-     "Service Coordinator": 8.0,
-     "Member Experience": 14.5,
-     "FOH Manager": 9.5,
-     "BOH Manager": 10.0
+     "Ops Tech C": 32.0,
+     "Service Coordinator": 8.0
     }
    },
    "2026-12-11": {
@@ -787,16 +795,16 @@
      "other": 42.5
     },
     "byType": {
-     "On Flex Coordinator": 8.5,
      "BOH Coordinator": 8.5,
+     "FOH Manager": 9.5,
+     "Member Experience": 21.5,
+     "On Flex Coordinator": 8.5,
      "Ops Specialist": 42.0,
-     "Ops Tech C": 24.0,
-     "Parts and Service": 8.0,
      "Ops Tech A": 8.0,
      "Ops Tech B": 16.0,
-     "Service Coordinator": 8.0,
-     "Member Experience": 21.5,
-     "FOH Manager": 9.5
+     "Ops Tech C": 24.0,
+     "Parts and Service": 8.0,
+     "Service Coordinator": 8.0
     }
    }
   },
@@ -813,13 +821,13 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
+     "FOH Coordinator": 7.5,
+     "Member Experience": 22.5,
      "Ops Specialist": 22.5,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
      "Ops Tech B": 14.0,
      "Ops Tech C": 7.5,
-     "Member Experience": 22.5,
-     "FOH Coordinator": 7.5
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0
     }
    },
    "2026-12-06": {
@@ -833,13 +841,13 @@
      "other": 15.5
     },
     "byType": {
-     "Ops Specialist": 22.5,
-     "Service Manager": 8.0,
-     "Ops Tech B": 7.5,
-     "Ops Tech A": 7.5,
-     "Ops Tech C": 7.5,
+     "FOH Coordinator": 7.5,
      "Member Experience": 22.5,
-     "FOH Coordinator": 7.5
+     "Ops Specialist": 22.5,
+     "Ops Tech A": 7.5,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 7.5,
+     "Service Manager": 8.0
     }
    },
    "2026-12-07": {
@@ -853,12 +861,12 @@
      "other": 8.0
     },
     "byType": {
+     "Member Experience": 21.0,
      "Ops Specialist": 22.5,
-     "Service Manager": 8.0,
-     "Ops Tech B": 7.5,
      "Ops Tech A": 7.5,
+     "Ops Tech B": 7.5,
      "Ops Tech C": 7.5,
-     "Member Experience": 21.0
+     "Service Manager": 8.0
     }
    },
    "2026-12-08": {
@@ -873,12 +881,12 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
+     "Member Experience": 22.5,
      "Ops Specialist": 22.5,
-     "Parts and Service": 7.5,
      "Ops Tech A": 6.5,
-     "Ops Tech C": 7.5,
      "Ops Tech B": 6.5,
-     "Member Experience": 22.5
+     "Ops Tech C": 7.5,
+     "Parts and Service": 7.5
     }
    },
    "2026-12-09": {
@@ -893,13 +901,13 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Ops Specialist": 15.0,
-     "Parts and Service": 7.5,
-     "Ops Tech A": 7.5,
-     "Ops Tech C": 7.5,
-     "Ops Tech B": 8.0,
+     "FOH Coordinator": 7.5,
      "Member Experience": 22.5,
-     "FOH Coordinator": 7.5
+     "Ops Specialist": 15.0,
+     "Ops Tech A": 7.5,
+     "Ops Tech B": 8.0,
+     "Ops Tech C": 7.5,
+     "Parts and Service": 7.5
     }
    },
    "2026-12-10": {
@@ -914,13 +922,13 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Ops Specialist": 22.5,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech B": 15.5,
-     "Ops Tech A": 7.5,
+     "FOH Coordinator": 7.5,
      "Member Experience": 23.5,
-     "FOH Coordinator": 7.5
+     "Ops Specialist": 22.5,
+     "Ops Tech A": 7.5,
+     "Ops Tech B": 15.5,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0
     }
    },
    "2026-12-11": {
@@ -935,12 +943,12 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Ops Specialist": 22.5,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech B": 14.0,
+     "FOH Coordinator": 7.5,
      "Member Experience": 15.0,
-     "FOH Coordinator": 7.5
+     "Ops Specialist": 22.5,
+     "Ops Tech B": 14.0,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0
     }
    }
   },
@@ -956,12 +964,12 @@
      "other": 15.0
     },
     "byType": {
+     "Member Experience": 22.5,
      "Ops Specialist": 37.5,
-     "Service Manager": 7.5,
      "Ops Tech A": 7.5,
      "Ops Tech C": 30.0,
-     "Member Experience": 22.5,
-     "R&P Outbound": 7.5
+     "R&P Outbound": 7.5,
+     "Service Manager": 7.5
     }
    },
    "2026-12-06": {
@@ -975,12 +983,12 @@
      "other": 15.0
     },
     "byType": {
-     "Ops Specialist": 37.5,
-     "Parts and Service": 7.5,
-     "Ops Tech C": 22.5,
-     "Ops Tech B": 7.5,
+     "FOH Manager": 7.5,
      "Member Experience": 15.0,
-     "FOH Manager": 7.5
+     "Ops Specialist": 37.5,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 22.5,
+     "Parts and Service": 7.5
     }
    },
    "2026-12-07": {
@@ -994,13 +1002,13 @@
      "other": 22.5
     },
     "byType": {
-     "Ops Specialist": 30.0,
-     "Parts and Service": 7.5,
-     "Ops Tech C": 22.5,
-     "Ops Tech B": 7.5,
-     "Overtime FOH": 7.5,
-     "Member Experience": 7.5,
      "FOH Manager": 7.5,
+     "Member Experience": 7.5,
+     "Ops Specialist": 30.0,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 22.5,
+     "Overtime FOH": 7.5,
+     "Parts and Service": 7.5,
      "R&P Outbound": 7.5
     }
    },
@@ -1015,15 +1023,15 @@
      "other": 30.0
     },
     "byType": {
-     "Ops Specialist": 37.5,
-     "Parts and Service": 7.5,
-     "Service Manager": 7.5,
-     "Ops Tech A": 7.5,
-     "Ops Tech C": 22.5,
-     "Ops Tech B": 7.5,
-     "Member Experience": 22.5,
      "FOH Manager": 7.5,
-     "R&P Outbound": 7.5
+     "Member Experience": 22.5,
+     "Ops Specialist": 37.5,
+     "Ops Tech A": 7.5,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 22.5,
+     "Parts and Service": 7.5,
+     "R&P Outbound": 7.5,
+     "Service Manager": 7.5
     }
    },
    "2026-12-09": {
@@ -1037,15 +1045,15 @@
      "other": 30.0
     },
     "byType": {
-     "Ops Specialist": 37.5,
-     "Parts and Service": 7.5,
-     "Service Manager": 7.5,
-     "Ops Tech A": 7.5,
-     "Ops Tech C": 15.0,
-     "Ops Tech B": 7.5,
-     "Member Experience": 15.0,
      "FOH Manager": 7.5,
-     "R&P Outbound": 7.5
+     "Member Experience": 15.0,
+     "Ops Specialist": 37.5,
+     "Ops Tech A": 7.5,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 15.0,
+     "Parts and Service": 7.5,
+     "R&P Outbound": 7.5,
+     "Service Manager": 7.5
     }
    },
    "2026-12-10": {
@@ -1059,13 +1067,13 @@
      "other": 15.0
     },
     "byType": {
+     "Member Experience": 22.5,
      "Ops Specialist": 45.0,
-     "Parts and Service": 7.5,
-     "Service Manager": 7.5,
      "Ops Tech A": 7.5,
-     "Ops Tech C": 15.0,
      "Ops Tech B": 7.5,
-     "Member Experience": 22.5
+     "Ops Tech C": 15.0,
+     "Parts and Service": 7.5,
+     "Service Manager": 7.5
     }
    },
    "2026-12-11": {
@@ -1079,19 +1087,19 @@
      "other": 15.0
     },
     "byType": {
+     "Member Experience": 30.0,
      "Ops Specialist": 37.5,
-     "Service Manager": 7.5,
      "Ops Tech A": 7.5,
      "Ops Tech C": 22.5,
-     "Member Experience": 30.0,
-     "R&P Outbound": 7.5
+     "R&P Outbound": 7.5,
+     "Service Manager": 7.5
     }
    }
   },
   "Dallas": {
    "2026-12-05": {
     "byBucket": {
-     "opsSpec": 8.0,
+     "opsSpec": 16.0,
      "mcMea": 8.0,
      "flp": 0.0,
      "techA": 0.0,
@@ -1100,14 +1108,14 @@
      "other": 0.0
     },
     "byType": {
-     "Ops Specialist": 8.0,
-     "Ops Tech C": 8.0,
-     "Member Experience": 8.0
+     "Member Experience": 8.0,
+     "Ops Specialist": 16.0,
+     "Ops Tech C": 8.0
     }
    },
    "2026-12-06": {
     "byBucket": {
-     "opsSpec": 16.0,
+     "opsSpec": 8.0,
      "mcMea": 8.0,
      "flp": 0.0,
      "techA": 0.0,
@@ -1116,12 +1124,12 @@
      "other": 9.5
     },
     "byType": {
-     "Ops Specialist": 16.0,
-     "Ops Tech C": 8.0,
-     "Member Experience": 8.0,
      "Break": 1.0,
      "FOH Manager": 7.5,
-     "Lunch \ud83c\udf54": 1.0
+     "Lunch 🍔": 1.0,
+     "Member Experience": 8.0,
+     "Ops Specialist": 8.0,
+     "Ops Tech C": 8.0
     }
    },
    "2026-12-07": {
@@ -1135,13 +1143,13 @@
      "other": 9.5
     },
     "byType": {
-     "Ops Specialist": 24.0,
-     "Ops Tech C": 8.0,
-     "Ops Tech A": 8.0,
-     "Member Experience": 8.0,
      "Break": 1.0,
      "FOH Manager": 7.5,
-     "Lunch \ud83c\udf54": 1.0
+     "Lunch 🍔": 1.0,
+     "Member Experience": 8.0,
+     "Ops Specialist": 24.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 8.0
     }
    },
    "2026-12-08": {
@@ -1155,13 +1163,13 @@
      "other": 10.0
     },
     "byType": {
-     "Ops Specialist": 32.0,
-     "Ops Tech C": 16.0,
-     "Ops Tech A": 8.0,
-     "Member Experience": 16.0,
      "Break": 1.5,
      "FOH Manager": 7.5,
-     "Lunch \ud83c\udf54": 1.0
+     "Lunch 🍔": 1.0,
+     "Member Experience": 16.0,
+     "Ops Specialist": 32.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 16.0
     }
    },
    "2026-12-09": {
@@ -1175,13 +1183,13 @@
      "other": 10.0
     },
     "byType": {
-     "Ops Specialist": 32.0,
-     "Ops Tech C": 16.0,
-     "Ops Tech A": 8.0,
-     "Member Experience": 16.0,
      "Break": 1.5,
      "FOH Manager": 7.5,
-     "Lunch \ud83c\udf54": 1.0
+     "Lunch 🍔": 1.0,
+     "Member Experience": 16.0,
+     "Ops Specialist": 32.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 16.0
     }
    },
    "2026-12-10": {
@@ -1195,13 +1203,13 @@
      "other": 10.0
     },
     "byType": {
-     "Ops Specialist": 24.0,
-     "Ops Tech C": 16.0,
-     "Ops Tech A": 8.0,
-     "Member Experience": 16.0,
      "Break": 1.5,
      "FOH Manager": 7.5,
-     "Lunch \ud83c\udf54": 1.0
+     "Lunch 🍔": 1.0,
+     "Member Experience": 16.0,
+     "Ops Specialist": 24.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 16.0
     }
    },
    "2026-12-11": {
@@ -1215,11 +1223,11 @@
      "other": 0.5
     },
     "byType": {
-     "Ops Specialist": 16.0,
-     "Ops Tech C": 8.0,
-     "Ops Tech A": 8.0,
+     "Break": 0.5,
      "Member Experience": 8.0,
-     "Break": 0.5
+     "Ops Specialist": 16.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 8.0
     }
    }
   },
@@ -1235,11 +1243,11 @@
      "other": 8.0
     },
     "byType": {
+     "FOH Manager": 8.0,
+     "Member Experience": 16.0,
      "Ops Specialist": 24.0,
      "Ops Tech B": 8.0,
-     "Ops Tech C": 16.0,
-     "Member Experience": 16.0,
-     "FOH Manager": 8.0
+     "Ops Tech C": 16.0
     }
    },
    "2026-12-06": {
@@ -1253,11 +1261,11 @@
      "other": 0.0
     },
     "byType": {
+     "Member Experience": 16.0,
      "Ops Specialist": 8.0,
-     "Ops Tech C": 16.0,
      "Ops Tech A": 8.0,
-     "Overtime FOH": 9.25,
-     "Member Experience": 16.0
+     "Ops Tech C": 16.0,
+     "Overtime FOH": 9.25
     }
    },
    "2026-12-07": {
@@ -1271,11 +1279,11 @@
      "other": 0.0
     },
     "byType": {
+     "Member Experience": 16.0,
      "Ops Specialist": 8.0,
-     "Ops Tech C": 16.0,
      "Ops Tech A": 8.0,
-     "Overtime FOH": 9.25,
-     "Member Experience": 16.0
+     "Ops Tech C": 16.0,
+     "Overtime FOH": 9.25
     }
    },
    "2026-12-08": {
@@ -1289,12 +1297,12 @@
      "other": 8.0
     },
     "byType": {
-     "Ops Specialist": 32.0,
-     "Ops Tech B": 8.0,
-     "Ops Tech C": 32.0,
-     "Ops Tech A": 8.0,
+     "FOH Manager": 8.0,
      "Member Experience": 32.0,
-     "FOH Manager": 8.0
+     "Ops Specialist": 32.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech B": 8.0,
+     "Ops Tech C": 32.0
     }
    },
    "2026-12-09": {
@@ -1308,12 +1316,12 @@
      "other": 8.0
     },
     "byType": {
-     "Ops Specialist": 32.0,
-     "Ops Tech B": 8.0,
-     "Ops Tech C": 32.0,
-     "Ops Tech A": 8.0,
+     "FOH Manager": 8.0,
      "Member Experience": 32.0,
-     "FOH Manager": 8.0
+     "Ops Specialist": 32.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech B": 8.0,
+     "Ops Tech C": 32.0
     }
    },
    "2026-12-10": {
@@ -1327,12 +1335,12 @@
      "other": 8.0
     },
     "byType": {
-     "Ops Specialist": 32.0,
-     "Ops Tech B": 8.0,
-     "Ops Tech C": 32.0,
-     "Ops Tech A": 8.0,
+     "FOH Manager": 8.0,
      "Member Experience": 32.0,
-     "FOH Manager": 8.0
+     "Ops Specialist": 32.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech B": 8.0,
+     "Ops Tech C": 32.0
     }
    },
    "2026-12-11": {
@@ -1346,11 +1354,11 @@
      "other": 8.0
     },
     "byType": {
+     "FOH Manager": 8.0,
+     "Member Experience": 16.0,
      "Ops Specialist": 24.0,
      "Ops Tech B": 8.0,
-     "Ops Tech C": 16.0,
-     "Member Experience": 16.0,
-     "FOH Manager": 8.0
+     "Ops Tech C": 16.0
     }
    }
   },
@@ -1366,10 +1374,10 @@
      "other": 8.0
     },
     "byType": {
-     "Ops Specialist": 52.5,
-     "Ops Tech C": 15.0,
+     "FOH Manager": 8.0,
      "Member Experience": 30.0,
-     "FOH Manager": 8.0
+     "Ops Specialist": 52.5,
+     "Ops Tech C": 15.0
     }
    },
    "2026-12-06": {
@@ -1383,9 +1391,9 @@
      "other": 0.0
     },
     "byType": {
+     "Member Experience": 30.0,
      "Ops Specialist": 37.5,
-     "Ops Tech C": 15.0,
-     "Member Experience": 30.0
+     "Ops Tech C": 15.0
     }
    },
    "2026-12-07": {
@@ -1399,11 +1407,11 @@
      "other": 8.0
     },
     "byType": {
+     "Member Experience": 22.5,
      "Ops Specialist": 30.0,
-     "Service Manager": 8.0,
-     "Ops Tech C": 15.0,
      "Ops Tech A": 7.5,
-     "Member Experience": 22.5
+     "Ops Tech C": 15.0,
+     "Service Manager": 8.0
     }
    },
    "2026-12-08": {
@@ -1417,12 +1425,12 @@
      "other": 16.0
     },
     "byType": {
-     "Ops Specialist": 30.0,
-     "Service Manager": 8.0,
-     "Ops Tech C": 30.0,
-     "Ops Tech A": 7.5,
+     "FOH Manager": 8.0,
      "Member Experience": 15.0,
-     "FOH Manager": 8.0
+     "Ops Specialist": 30.0,
+     "Ops Tech A": 7.5,
+     "Ops Tech C": 30.0,
+     "Service Manager": 8.0
     }
    },
    "2026-12-09": {
@@ -1436,12 +1444,12 @@
      "other": 16.0
     },
     "byType": {
-     "Ops Specialist": 30.0,
-     "Service Manager": 8.0,
-     "Ops Tech C": 30.0,
-     "Ops Tech A": 7.5,
+     "FOH Manager": 8.0,
      "Member Experience": 15.0,
-     "FOH Manager": 8.0
+     "Ops Specialist": 30.0,
+     "Ops Tech A": 7.5,
+     "Ops Tech C": 30.0,
+     "Service Manager": 8.0
     }
    },
    "2026-12-10": {
@@ -1455,12 +1463,12 @@
      "other": 16.0
     },
     "byType": {
-     "Ops Specialist": 30.0,
-     "Service Manager": 8.0,
-     "Ops Tech C": 30.0,
-     "Ops Tech A": 7.5,
+     "FOH Manager": 8.0,
      "Member Experience": 15.0,
-     "FOH Manager": 8.0
+     "Ops Specialist": 30.0,
+     "Ops Tech A": 7.5,
+     "Ops Tech C": 30.0,
+     "Service Manager": 8.0
     }
    },
    "2026-12-11": {
@@ -1474,12 +1482,12 @@
      "other": 16.0
     },
     "byType": {
-     "Ops Specialist": 45.0,
-     "Service Manager": 8.0,
-     "Ops Tech C": 15.0,
-     "Ops Tech A": 7.5,
+     "FOH Manager": 8.0,
      "Member Experience": 22.5,
-     "FOH Manager": 8.0
+     "Ops Specialist": 45.0,
+     "Ops Tech A": 7.5,
+     "Ops Tech C": 15.0,
+     "Service Manager": 8.0
     }
    }
   },
@@ -1495,11 +1503,11 @@
      "other": 15.5
     },
     "byType": {
-     "Ops Specialist": 16.0,
-     "Parts and Service": 7.5,
-     "Ops Tech C": 8.0,
+     "FOH Manager": 8.0,
      "Member Experience": 16.5,
-     "FOH Manager": 8.0
+     "Ops Specialist": 16.0,
+     "Ops Tech C": 8.0,
+     "Parts and Service": 7.5
     }
    },
    "2026-12-06": {
@@ -1513,11 +1521,11 @@
      "other": 15.5
     },
     "byType": {
-     "Ops Specialist": 16.0,
-     "Parts and Service": 7.5,
-     "Ops Tech C": 8.0,
+     "BOH Manager": 8.0,
      "Member Experience": 16.0,
-     "BOH Manager": 8.0
+     "Ops Specialist": 16.0,
+     "Ops Tech C": 8.0,
+     "Parts and Service": 7.5
     }
    },
    "2026-12-07": {
@@ -1531,13 +1539,13 @@
      "other": 23.5
     },
     "byType": {
-     "Ops Specialist": 8.0,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech C": 8.5,
-     "Ops Tech A": 8.0,
+     "BOH Manager": 8.0,
      "Member Experience": 16.0,
-     "BOH Manager": 8.0
+     "Ops Specialist": 8.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 8.5,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0
     }
    },
    "2026-12-08": {
@@ -1551,14 +1559,14 @@
      "other": 31.5
     },
     "byType": {
-     "Ops Specialist": 24.0,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech C": 17.0,
-     "Ops Tech A": 8.0,
-     "Member Experience": 16.0,
+     "BOH Manager": 8.0,
      "FOH Manager": 8.0,
-     "BOH Manager": 8.0
+     "Member Experience": 16.0,
+     "Ops Specialist": 24.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 17.0,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0
     }
    },
    "2026-12-09": {
@@ -1572,14 +1580,14 @@
      "other": 31.5
     },
     "byType": {
-     "Ops Specialist": 16.0,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech C": 17.0,
-     "Ops Tech A": 8.0,
-     "Member Experience": 16.0,
+     "BOH Manager": 8.0,
      "FOH Manager": 8.0,
-     "BOH Manager": 8.0
+     "Member Experience": 16.0,
+     "Ops Specialist": 16.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 17.0,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0
     }
    },
    "2026-12-10": {
@@ -1593,13 +1601,13 @@
      "other": 24.0
     },
     "byType": {
-     "Ops Specialist": 24.0,
-     "Service Manager": 8.0,
-     "Ops Tech C": 17.0,
-     "Ops Tech A": 8.0,
-     "Member Experience": 24.0,
+     "BOH Manager": 8.0,
      "FOH Manager": 8.0,
-     "BOH Manager": 8.0
+     "Member Experience": 24.0,
+     "Ops Specialist": 24.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 17.0,
+     "Service Manager": 8.0
     }
    },
    "2026-12-11": {
@@ -1613,12 +1621,12 @@
      "other": 16.0
     },
     "byType": {
+     "FOH Manager": 8.0,
+     "Member Experience": 16.0,
      "Ops Specialist": 16.0,
-     "Service Manager": 8.0,
      "Ops Tech A": 8.0,
      "Ops Tech C": 8.5,
-     "Member Experience": 16.0,
-     "FOH Manager": 8.0
+     "Service Manager": 8.0
     }
    }
   },
@@ -1634,9 +1642,9 @@
      "other": 0.0
     },
     "byType": {
+     "Member Experience": 7.5,
      "Ops Specialist": 7.5,
-     "Ops Tech C": 7.5,
-     "Member Experience": 7.5
+     "Ops Tech C": 7.5
     }
    },
    "2026-12-06": {
@@ -1651,9 +1659,9 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
+     "Member Experience": 7.5,
      "Ops Specialist": 7.5,
-     "Ops Tech B": 7.5,
-     "Member Experience": 7.5
+     "Ops Tech B": 7.5
     }
    },
    "2026-12-07": {
@@ -1668,9 +1676,9 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
+     "Member Experience": 7.5,
      "Ops Specialist": 7.5,
-     "Ops Tech B": 7.5,
-     "Member Experience": 7.5
+     "Ops Tech B": 7.5
     }
    },
    "2026-12-08": {
@@ -1685,10 +1693,10 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
+     "Member Experience": 14.0,
      "Ops Specialist": 15.0,
      "Ops Tech B": 7.5,
-     "Ops Tech C": 7.5,
-     "Member Experience": 14.0
+     "Ops Tech C": 7.5
     }
    },
    "2026-12-09": {
@@ -1703,11 +1711,11 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
+     "Coaching (Ops)": 1.0,
+     "Member Experience": 14.0,
      "Ops Specialist": 15.0,
      "Ops Tech B": 7.5,
-     "Ops Tech C": 7.5,
-     "Member Experience": 14.0,
-     "Coaching (Ops)": 1.0
+     "Ops Tech C": 7.5
     }
    },
    "2026-12-10": {
@@ -1722,11 +1730,11 @@
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Ops Specialist": 14.0,
      "Coaching (Ops)": 1.0,
+     "Member Experience": 15.0,
+     "Ops Specialist": 14.0,
      "Ops Tech B": 7.5,
-     "Ops Tech C": 7.5,
-     "Member Experience": 15.0
+     "Ops Tech C": 7.5
     }
    },
    "2026-12-11": {
@@ -1740,9 +1748,9 @@
      "other": 0.0
     },
     "byType": {
+     "Member Experience": 7.5,
      "Ops Specialist": 7.5,
-     "Ops Tech C": 7.5,
-     "Member Experience": 7.5
+     "Ops Tech C": 7.5
     }
    }
   }
@@ -1762,7 +1770,7 @@
    "2026-12-06": 28.0,
    "2026-12-07": 17.75,
    "2026-12-08": 8.75,
-   "2026-12-09": 8.75,
+   "2026-12-09": 17.75,
    "2026-12-10": 8.75,
    "2026-12-11": 0.0
   },
@@ -1954,24 +1962,24 @@
    "New England": {
     "2026-12-05": {
      "Pickup": 14,
-     "Swap": 14,
+     "Swap": 15,
      "Delivery": 1,
-     "Return": 5
+     "Return": 8
     },
     "2026-12-06": {
-     "Pickup": 20,
+     "Pickup": 22,
      "Swap": 9,
-     "Delivery": 0,
+     "Delivery": 1,
      "Return": 11
     },
     "2026-12-07": {
-     "Pickup": 12,
+     "Pickup": 14,
      "Swap": 7,
      "Delivery": 0,
      "Return": 1
     },
     "2026-12-08": {
-     "Pickup": 8,
+     "Pickup": 9,
      "Swap": 10,
      "Delivery": 0,
      "Return": 0
@@ -1980,13 +1988,13 @@
      "Pickup": 8,
      "Swap": 10,
      "Delivery": 0,
-     "Return": 2
+     "Return": 1
     },
     "2026-12-10": {
      "Pickup": 4,
      "Swap": 9,
      "Delivery": 0,
-     "Return": 2
+     "Return": 3
     },
     "2026-12-11": {
      "Pickup": 5,
@@ -1997,20 +2005,20 @@
    },
    "Stone Mountain": {
     "2026-12-05": {
-     "Pickup": 23,
+     "Pickup": 22,
      "Swap": 21,
      "Delivery": 0,
-     "Return": 9
+     "Return": 10
     },
     "2026-12-06": {
-     "Pickup": 25,
-     "Swap": 19,
+     "Pickup": 26,
+     "Swap": 22,
      "Delivery": 3,
      "Return": 1
     },
     "2026-12-07": {
-     "Pickup": 12,
-     "Swap": 10,
+     "Pickup": 17,
+     "Swap": 12,
      "Delivery": 1,
      "Return": 0
     },
@@ -2028,7 +2036,7 @@
     },
     "2026-12-10": {
      "Pickup": 1,
-     "Swap": 3,
+     "Swap": 4,
      "Delivery": 0,
      "Return": 1
     },
@@ -2044,19 +2052,19 @@
      "Pickup": 12,
      "Swap": 6,
      "Delivery": 0,
-     "Return": 5
+     "Return": 8
     },
     "2026-12-06": {
-     "Pickup": 20,
-     "Swap": 13,
+     "Pickup": 23,
+     "Swap": 14,
      "Delivery": 0,
-     "Return": 4
+     "Return": 5
     },
     "2026-12-07": {
      "Pickup": 4,
      "Swap": 0,
      "Delivery": 0,
-     "Return": 1
+     "Return": 2
     },
     "2026-12-08": {
      "Pickup": 3,
@@ -2097,26 +2105,26 @@
      "Return": 4
     },
     "2026-12-07": {
-     "Pickup": 18,
+     "Pickup": 17,
      "Swap": 2,
      "Delivery": 0,
      "Return": 3
     },
     "2026-12-08": {
-     "Pickup": 2,
+     "Pickup": 4,
      "Swap": 2,
      "Delivery": 0,
      "Return": 1
     },
     "2026-12-09": {
      "Pickup": 1,
-     "Swap": 2,
+     "Swap": 4,
      "Delivery": 0,
      "Return": 0
     },
     "2026-12-10": {
      "Pickup": 2,
-     "Swap": 0,
+     "Swap": 1,
      "Delivery": 0,
      "Return": 1
     },
@@ -2132,22 +2140,22 @@
      "Pickup": 8,
      "Swap": 5,
      "Delivery": 1,
-     "Return": 4
+     "Return": 5
     },
     "2026-12-06": {
-     "Pickup": 4,
+     "Pickup": 3,
      "Swap": 3,
      "Delivery": 0,
      "Return": 1
     },
     "2026-12-07": {
      "Pickup": 6,
-     "Swap": 4,
+     "Swap": 5,
      "Delivery": 0,
-     "Return": 2
+     "Return": 3
     },
     "2026-12-08": {
-     "Pickup": 3,
+     "Pickup": 4,
      "Swap": 1,
      "Delivery": 0,
      "Return": 0
@@ -2179,7 +2187,7 @@
      "Return": 2
     },
     "2026-12-06": {
-     "Pickup": 12,
+     "Pickup": 13,
      "Swap": 5,
      "Delivery": 0,
      "Return": 2
@@ -2194,7 +2202,7 @@
      "Pickup": 3,
      "Swap": 2,
      "Delivery": 0,
-     "Return": 0
+     "Return": 1
     },
     "2026-12-09": {
      "Pickup": 0,
@@ -2223,14 +2231,14 @@
      "Return": 4
     },
     "2026-12-06": {
-     "Pickup": 7,
+     "Pickup": 6,
      "Swap": 0,
      "Delivery": 0,
      "Return": 0
     },
     "2026-12-07": {
      "Pickup": 7,
-     "Swap": 1,
+     "Swap": 2,
      "Delivery": 0,
      "Return": 0
     },
@@ -2238,7 +2246,7 @@
      "Pickup": 2,
      "Swap": 2,
      "Delivery": 0,
-     "Return": 0
+     "Return": 1
     },
     "2026-12-09": {
      "Pickup": 2,
@@ -2267,20 +2275,20 @@
      "Return": 6
     },
     "2026-12-06": {
-     "Pickup": 2,
-     "Swap": 4,
+     "Pickup": 3,
+     "Swap": 5,
      "Delivery": 0,
      "Return": 2
     },
     "2026-12-07": {
      "Pickup": 3,
-     "Swap": 3,
+     "Swap": 4,
      "Delivery": 0,
      "Return": 4
     },
     "2026-12-08": {
      "Pickup": 2,
-     "Swap": 1,
+     "Swap": 0,
      "Delivery": 0,
      "Return": 2
     },
@@ -2311,10 +2319,10 @@
      "Return": 2
     },
     "2026-12-06": {
-     "Pickup": 6,
+     "Pickup": 10,
      "Swap": 1,
      "Delivery": 0,
-     "Return": 3
+     "Return": 4
     },
     "2026-12-07": {
      "Pickup": 0,
@@ -2338,7 +2346,7 @@
      "Pickup": 0,
      "Swap": 0,
      "Delivery": 0,
-     "Return": 0
+     "Return": 1
     },
     "2026-12-11": {
      "Pickup": 2,
@@ -2486,7 +2494,7 @@
      },
      "2026-12-04": {
       "Pickup": 10,
-      "Swap": 10,
+      "Swap": 9,
       "Delivery": 1,
       "Return": 11
      }
@@ -2574,9 +2582,9 @@
      },
      "2026-12-04": {
       "Pickup": 10,
-      "Swap": 4,
+      "Swap": 5,
       "Delivery": 0,
-      "Return": 9
+      "Return": 15
      }
     },
     "Larchmont": {
@@ -2705,10 +2713,10 @@
       "Return": 9
      },
      "2026-12-04": {
-      "Pickup": 9,
+      "Pickup": 8,
       "Swap": 4,
       "Delivery": 0,
-      "Return": 3
+      "Return": 4
      }
     },
     "Dallas": {
@@ -2796,7 +2804,7 @@
       "Pickup": 4,
       "Swap": 1,
       "Delivery": 0,
-      "Return": 10
+      "Return": 12
      }
     },
     "El Monte": {
@@ -2884,7 +2892,7 @@
       "Pickup": 7,
       "Swap": 1,
       "Delivery": 0,
-      "Return": 2
+      "Return": 3
      }
     },
     "West Nashville": {
@@ -2945,12 +2953,12 @@
      "sourceEvents": {
       "2026-12-02": 21,
       "2026-12-03": 17,
-      "2026-12-04": 21
+      "2026-12-04": 20
      },
      "impliedCalls": {
       "2026-12-05": 21,
       "2026-12-06": 17,
-      "2026-12-07": 21
+      "2026-12-07": 20
      }
     },
     "Stone Mountain": {
@@ -2969,12 +2977,12 @@
      "sourceEvents": {
       "2026-12-02": 9,
       "2026-12-03": 9,
-      "2026-12-04": 14
+      "2026-12-04": 15
      },
      "impliedCalls": {
       "2026-12-05": 9,
       "2026-12-06": 9,
-      "2026-12-07": 14
+      "2026-12-07": 15
      }
     },
     "Larchmont": {
@@ -3005,12 +3013,12 @@
      "sourceEvents": {
       "2026-12-02": 9,
       "2026-12-03": 11,
-      "2026-12-04": 13
+      "2026-12-04": 12
      },
      "impliedCalls": {
       "2026-12-05": 9,
       "2026-12-06": 11,
-      "2026-12-07": 13
+      "2026-12-07": 12
      }
     },
     "Dallas": {
@@ -3110,10 +3118,10 @@
      }
     },
     "2026-12-09": {
-     "activeBookings": 12,
-     "activeEstMin": 630,
+     "activeBookings": 13,
+     "activeEstMin": 690,
      "byStatus": {
-      "active": 12,
+      "active": 13,
       "cancelled": 2
      }
     },
@@ -3136,11 +3144,11 @@
    },
    "Stone Mountain": {
     "2026-12-05": {
-     "activeBookings": 35,
-     "activeEstMin": 1836,
+     "activeBookings": 34,
+     "activeEstMin": 1788,
      "byStatus": {
-      "active": 35,
-      "cancelled": 1
+      "active": 34,
+      "cancelled": 2
      }
     },
     "2026-12-06": {
@@ -3160,34 +3168,34 @@
      }
     },
     "2026-12-08": {
-     "activeBookings": 13,
-     "activeEstMin": 1158,
+     "activeBookings": 19,
+     "activeEstMin": 1482,
      "byStatus": {
-      "active": 13,
+      "active": 19,
       "cancelled": 0
      }
     },
     "2026-12-09": {
-     "activeBookings": 5,
-     "activeEstMin": 348,
+     "activeBookings": 6,
+     "activeEstMin": 408,
      "byStatus": {
-      "active": 5,
+      "active": 6,
       "cancelled": 0
      }
     },
     "2026-12-10": {
-     "activeBookings": 5,
-     "activeEstMin": 270,
+     "activeBookings": 6,
+     "activeEstMin": 300,
      "byStatus": {
-      "active": 5,
+      "active": 6,
       "cancelled": 0
      }
     },
     "2026-12-11": {
-     "activeBookings": 3,
-     "activeEstMin": 108,
+     "activeBookings": 5,
+     "activeEstMin": 318,
      "byStatus": {
-      "active": 3,
+      "active": 5,
       "cancelled": 0
      }
     }
@@ -3218,10 +3226,10 @@
      }
     },
     "2026-12-08": {
-     "activeBookings": 15,
-     "activeEstMin": 717,
+     "activeBookings": 20,
+     "activeEstMin": 957,
      "byStatus": {
-      "active": 15,
+      "active": 20,
       "cancelled": 0
      }
     },
@@ -3234,10 +3242,10 @@
      }
     },
     "2026-12-10": {
-     "activeBookings": 14,
-     "activeEstMin": 888,
+     "activeBookings": 13,
+     "activeEstMin": 798,
      "byStatus": {
-      "active": 14,
+      "active": 13,
       "cancelled": 0
      }
     },
@@ -3292,10 +3300,10 @@
      }
     },
     "2026-12-10": {
-     "activeBookings": 0,
-     "activeEstMin": 0,
+     "activeBookings": 1,
+     "activeEstMin": 60,
      "byStatus": {
-      "active": 0,
+      "active": 1,
       "cancelled": 0
      }
     },
@@ -3310,18 +3318,18 @@
    },
    "South Charlotte": {
     "2026-12-05": {
-     "activeBookings": 8,
-     "activeEstMin": 318,
+     "activeBookings": 9,
+     "activeEstMin": 348,
      "byStatus": {
-      "active": 8,
+      "active": 9,
       "cancelled": 0
      }
     },
     "2026-12-06": {
-     "activeBookings": 4,
-     "activeEstMin": 150,
+     "activeBookings": 6,
+     "activeEstMin": 360,
      "byStatus": {
-      "active": 4,
+      "active": 6,
       "cancelled": 0
      }
     },
@@ -3358,10 +3366,10 @@
      }
     },
     "2026-12-11": {
-     "activeBookings": 0,
-     "activeEstMin": 0,
+     "activeBookings": 1,
+     "activeEstMin": 90,
      "byStatus": {
-      "active": 0,
+      "active": 1,
       "cancelled": 0
      }
     }
@@ -3492,11 +3500,11 @@
      }
     },
     "2026-12-06": {
-     "activeBookings": 8,
-     "activeEstMin": 594,
+     "activeBookings": 7,
+     "activeEstMin": 576,
      "byStatus": {
-      "active": 8,
-      "cancelled": 1
+      "active": 7,
+      "cancelled": 2
      }
     },
     "2026-12-07": {
@@ -3690,11 +3698,11 @@
      }
     },
     "2026-12-09": {
-     "activeBookings": 7,
-     "activeEstMin": 246,
+     "activeBookings": 6,
+     "activeEstMin": 216,
      "byStatus": {
-      "active": 7,
-      "cancelled": 0
+      "active": 6,
+      "cancelled": 1
      }
     },
     "2026-12-10": {
@@ -3742,13 +3750,13 @@
      }
     },
     "2026-12-07": {
-     "jobs": 6,
-     "laborMinutes": 570,
+     "jobs": 7,
+     "laborMinutes": 600,
      "completedJobs": 0,
      "completedMinutes": 0,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 6,
+      "active": 7,
       "completed": 0,
       "cancelled": 0
      }
@@ -3766,20 +3774,8 @@
      }
     },
     "2026-12-09": {
-     "jobs": 2,
-     "laborMinutes": 78,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 2,
-      "completed": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-10": {
      "jobs": 3,
-     "laborMinutes": 672,
+     "laborMinutes": 138,
      "completedJobs": 0,
      "completedMinutes": 0,
      "infleetJobs": 0,
@@ -3789,14 +3785,26 @@
       "cancelled": 0
      }
     },
-    "2026-12-11": {
-     "jobs": 2,
-     "laborMinutes": 90,
+    "2026-12-10": {
+     "jobs": 6,
+     "laborMinutes": 762,
      "completedJobs": 0,
      "completedMinutes": 0,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 2,
+      "active": 6,
+      "completed": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-11": {
+     "jobs": 4,
+     "laborMinutes": 198,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 4,
       "completed": 0,
       "cancelled": 0
      }
@@ -3804,14 +3812,14 @@
    },
    "Stone Mountain": {
     "2026-12-05": {
-     "jobs": 5,
-     "laborMinutes": 180,
-     "completedJobs": 4,
-     "completedMinutes": 450,
+     "jobs": 4,
+     "laborMinutes": 150,
+     "completedJobs": 5,
+     "completedMinutes": 480,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 5,
-      "completed": 4,
+      "active": 4,
+      "completed": 5,
       "cancelled": 0
      }
     },
@@ -3828,14 +3836,14 @@
      }
     },
     "2026-12-07": {
-     "jobs": 11,
-     "laborMinutes": 410,
-     "completedJobs": 7,
-     "completedMinutes": 210,
+     "jobs": 10,
+     "laborMinutes": 380,
+     "completedJobs": 8,
+     "completedMinutes": 240,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 11,
-      "completed": 7,
+      "active": 10,
+      "completed": 8,
       "cancelled": 0
      }
     },
@@ -3852,14 +3860,14 @@
      }
     },
     "2026-12-09": {
-     "jobs": 3,
-     "laborMinutes": 168,
-     "completedJobs": 7,
-     "completedMinutes": 198,
+     "jobs": 2,
+     "laborMinutes": 138,
+     "completedJobs": 8,
+     "completedMinutes": 228,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 3,
-      "completed": 7,
+      "active": 2,
+      "completed": 8,
       "cancelled": 0
      }
     },
@@ -3890,14 +3898,14 @@
    },
    "Marietta": {
     "2026-12-05": {
-     "jobs": 8,
-     "laborMinutes": 270,
-     "completedJobs": 0,
-     "completedMinutes": 0,
+     "jobs": 7,
+     "laborMinutes": 240,
+     "completedJobs": 1,
+     "completedMinutes": 30,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 8,
-      "completed": 0,
+      "active": 7,
+      "completed": 1,
       "cancelled": 0
      }
     },
@@ -4731,17 +4739,17 @@
    },
    "Stone Mountain": {
     "2026-12-05": {
-     "bookings": 3,
-     "remainingMin": 78,
-     "bookedMin": 78,
+     "bookings": 2,
+     "remainingMin": 60,
+     "bookedMin": 60,
      "byStatus": {
-      "active": 3,
-      "cancelled": 0
+      "active": 2,
+      "cancelled": 1
      }
     },
     "2026-12-06": {
      "bookings": 3,
-     "remainingMin": 153,
+     "remainingMin": 171,
      "bookedMin": 153,
      "byStatus": {
       "active": 3,
@@ -4805,11 +4813,11 @@
      }
     },
     "2026-12-06": {
-     "bookings": 2,
-     "remainingMin": 78,
-     "bookedMin": 78,
+     "bookings": 1,
+     "remainingMin": 60,
+     "bookedMin": 60,
      "byStatus": {
-      "active": 2,
+      "active": 1,
       "cancelled": 0
      }
     },
@@ -4870,11 +4878,11 @@
      }
     },
     "2026-12-06": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
+     "bookings": 1,
+     "remainingMin": 60,
+     "bookedMin": 60,
      "byStatus": {
-      "active": 0,
+      "active": 1,
       "cancelled": 0
      }
     },
@@ -5413,7 +5421,7 @@
      "2026-12-06": {
       "totalAllocatedMin": 2997,
       "totalBookedMin": 1284,
-      "totalLedgerBookedMin": 1224,
+      "totalLedgerBookedMin": 1284,
       "byBucket": {
        "orders": {
         "jobs": 12,
@@ -5431,13 +5439,13 @@
         "jobs": 1,
         "allocatedMin": 1499,
         "bookedMin": 90,
-        "ledgerBookedMin": 90
+        "ledgerBookedMin": 150
        }
       }
      },
      "2026-12-07": {
       "totalAllocatedMin": 3430,
-      "totalBookedMin": 2454,
+      "totalBookedMin": 2484,
       "totalLedgerBookedMin": 2454,
       "byBucket": {
        "orders": {
@@ -5453,9 +5461,9 @@
         "ledgerBookedMin": 720
        },
        "unassignedService": {
-        "jobs": 6,
+        "jobs": 7,
         "allocatedMin": 1715,
-        "bookedMin": 570,
+        "bookedMin": 600,
         "ledgerBookedMin": 600
        }
       }
@@ -5487,8 +5495,8 @@
      },
      "2026-12-09": {
       "totalAllocatedMin": 3456,
-      "totalBookedMin": 1830,
-      "totalLedgerBookedMin": 1740,
+      "totalBookedMin": 1950,
+      "totalLedgerBookedMin": 1800,
       "byBucket": {
        "orders": {
         "jobs": 12,
@@ -5497,23 +5505,23 @@
         "ledgerBookedMin": 1122
        },
        "onFlexService": {
-        "jobs": 12,
+        "jobs": 13,
         "allocatedMin": 691,
-        "bookedMin": 630,
-        "ledgerBookedMin": 480
+        "bookedMin": 690,
+        "ledgerBookedMin": 540
        },
        "unassignedService": {
-        "jobs": 2,
+        "jobs": 3,
         "allocatedMin": 1728,
-        "bookedMin": 78,
+        "bookedMin": 138,
         "ledgerBookedMin": 138
        }
       }
      },
      "2026-12-10": {
       "totalAllocatedMin": 5050,
-      "totalBookedMin": 2586,
-      "totalLedgerBookedMin": 2586,
+      "totalBookedMin": 2676,
+      "totalLedgerBookedMin": 2646,
       "byBucket": {
        "orders": {
         "jobs": 17,
@@ -5528,17 +5536,17 @@
         "ledgerBookedMin": 828
        },
        "unassignedService": {
-        "jobs": 3,
+        "jobs": 6,
         "allocatedMin": 2525,
-        "bookedMin": 672,
-        "ledgerBookedMin": 702
+        "bookedMin": 762,
+        "ledgerBookedMin": 762
        }
       }
      },
      "2026-12-11": {
       "totalAllocatedMin": 2997,
-      "totalBookedMin": 1350,
-      "totalLedgerBookedMin": 1350,
+      "totalBookedMin": 1458,
+      "totalLedgerBookedMin": 1458,
       "byBucket": {
        "orders": {
         "jobs": 13,
@@ -5553,10 +5561,10 @@
         "ledgerBookedMin": 354
        },
        "unassignedService": {
-        "jobs": 2,
+        "jobs": 4,
         "allocatedMin": 1499,
-        "bookedMin": 90,
-        "ledgerBookedMin": 90
+        "bookedMin": 198,
+        "ledgerBookedMin": 198
        }
       }
      }
@@ -5564,39 +5572,39 @@
     "Stone Mountain": {
      "2026-12-05": {
       "totalAllocatedMin": 4992,
-      "totalBookedMin": 2094,
-      "totalLedgerBookedMin": 2004,
+      "totalBookedMin": 1998,
+      "totalLedgerBookedMin": 1878,
       "byBucket": {
        "orders": {
-        "jobs": 3,
+        "jobs": 2,
         "allocatedMin": 1498,
-        "bookedMin": 78,
-        "ledgerBookedMin": 78
+        "bookedMin": 60,
+        "ledgerBookedMin": 60
        },
        "onFlexService": {
-        "jobs": 35,
+        "jobs": 34,
         "allocatedMin": 2396,
-        "bookedMin": 1836,
-        "ledgerBookedMin": 1746
+        "bookedMin": 1788,
+        "ledgerBookedMin": 1698
        },
        "unassignedService": {
-        "jobs": 5,
+        "jobs": 4,
         "allocatedMin": 1098,
-        "bookedMin": 180,
-        "ledgerBookedMin": 180
+        "bookedMin": 150,
+        "ledgerBookedMin": 120
        }
       }
      },
      "2026-12-06": {
       "totalAllocatedMin": 3456,
-      "totalBookedMin": 1947,
-      "totalLedgerBookedMin": 1887,
+      "totalBookedMin": 1965,
+      "totalLedgerBookedMin": 1905,
       "byBucket": {
        "orders": {
         "jobs": 3,
         "allocatedMin": 1037,
-        "bookedMin": 153,
-        "ledgerBookedMin": 153
+        "bookedMin": 171,
+        "ledgerBookedMin": 171
        },
        "onFlexService": {
         "jobs": 22,
@@ -5614,7 +5622,7 @@
      },
      "2026-12-07": {
       "totalAllocatedMin": 8880,
-      "totalBookedMin": 2570,
+      "totalBookedMin": 2540,
       "totalLedgerBookedMin": 2540,
       "byBucket": {
        "orders": {
@@ -5630,17 +5638,17 @@
         "ledgerBookedMin": 1974
        },
        "unassignedService": {
-        "jobs": 11,
+        "jobs": 10,
         "allocatedMin": 1954,
-        "bookedMin": 410,
+        "bookedMin": 380,
         "ledgerBookedMin": 410
        }
       }
      },
      "2026-12-08": {
       "totalAllocatedMin": 7344,
-      "totalBookedMin": 1206,
-      "totalLedgerBookedMin": 1206,
+      "totalBookedMin": 1530,
+      "totalLedgerBookedMin": 1530,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -5649,10 +5657,10 @@
         "ledgerBookedMin": 18
        },
        "onFlexService": {
-        "jobs": 13,
+        "jobs": 19,
         "allocatedMin": 3525,
-        "bookedMin": 1158,
-        "ledgerBookedMin": 1158
+        "bookedMin": 1482,
+        "ledgerBookedMin": 1482
        },
        "unassignedService": {
         "jobs": 1,
@@ -5664,8 +5672,8 @@
      },
      "2026-12-09": {
       "totalAllocatedMin": 10104,
-      "totalBookedMin": 576,
-      "totalLedgerBookedMin": 546,
+      "totalBookedMin": 606,
+      "totalLedgerBookedMin": 606,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -5674,23 +5682,23 @@
         "ledgerBookedMin": 60
        },
        "onFlexService": {
-        "jobs": 5,
+        "jobs": 6,
         "allocatedMin": 4850,
-        "bookedMin": 348,
-        "ledgerBookedMin": 348
+        "bookedMin": 408,
+        "ledgerBookedMin": 408
        },
        "unassignedService": {
-        "jobs": 3,
+        "jobs": 2,
         "allocatedMin": 2223,
-        "bookedMin": 168,
+        "bookedMin": 138,
         "ledgerBookedMin": 138
        }
       }
      },
      "2026-12-10": {
       "totalAllocatedMin": 7727,
-      "totalBookedMin": 318,
-      "totalLedgerBookedMin": 318,
+      "totalBookedMin": 348,
+      "totalLedgerBookedMin": 348,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -5699,10 +5707,10 @@
         "ledgerBookedMin": 48
        },
        "onFlexService": {
-        "jobs": 5,
+        "jobs": 6,
         "allocatedMin": 3709,
-        "bookedMin": 270,
-        "ledgerBookedMin": 270
+        "bookedMin": 300,
+        "ledgerBookedMin": 300
        },
        "unassignedService": {
         "jobs": 0,
@@ -5714,8 +5722,8 @@
      },
      "2026-12-11": {
       "totalAllocatedMin": 9648,
-      "totalBookedMin": 108,
-      "totalLedgerBookedMin": 108,
+      "totalBookedMin": 318,
+      "totalLedgerBookedMin": 318,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -5724,10 +5732,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 3,
+        "jobs": 5,
         "allocatedMin": 4631,
-        "bookedMin": 108,
-        "ledgerBookedMin": 108
+        "bookedMin": 318,
+        "ledgerBookedMin": 318
        },
        "unassignedService": {
         "jobs": 0,
@@ -5741,8 +5749,8 @@
     "Marietta": {
      "2026-12-05": {
       "totalAllocatedMin": 1482,
-      "totalBookedMin": 1170,
-      "totalLedgerBookedMin": 1170,
+      "totalBookedMin": 1140,
+      "totalLedgerBookedMin": 1140,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -5757,23 +5765,23 @@
         "ledgerBookedMin": 900
        },
        "unassignedService": {
-        "jobs": 8,
+        "jobs": 7,
         "allocatedMin": 326,
-        "bookedMin": 270,
-        "ledgerBookedMin": 270
+        "bookedMin": 240,
+        "ledgerBookedMin": 240
        }
       }
      },
      "2026-12-06": {
       "totalAllocatedMin": 2422,
-      "totalBookedMin": 1218,
-      "totalLedgerBookedMin": 1218,
+      "totalBookedMin": 1200,
+      "totalLedgerBookedMin": 1200,
       "byBucket": {
        "orders": {
-        "jobs": 2,
+        "jobs": 1,
         "allocatedMin": 363,
-        "bookedMin": 78,
-        "ledgerBookedMin": 78
+        "bookedMin": 60,
+        "ledgerBookedMin": 60
        },
        "onFlexService": {
         "jobs": 21,
@@ -5816,8 +5824,8 @@
      },
      "2026-12-08": {
       "totalAllocatedMin": 3819,
-      "totalBookedMin": 717,
-      "totalLedgerBookedMin": 717,
+      "totalBookedMin": 957,
+      "totalLedgerBookedMin": 957,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -5826,10 +5834,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 15,
+        "jobs": 20,
         "allocatedMin": 2406,
-        "bookedMin": 717,
-        "ledgerBookedMin": 717
+        "bookedMin": 957,
+        "ledgerBookedMin": 957
        },
        "unassignedService": {
         "jobs": 0,
@@ -5866,8 +5874,8 @@
      },
      "2026-12-10": {
       "totalAllocatedMin": 3306,
-      "totalBookedMin": 888,
-      "totalLedgerBookedMin": 858,
+      "totalBookedMin": 798,
+      "totalLedgerBookedMin": 768,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -5876,10 +5884,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 14,
+        "jobs": 13,
         "allocatedMin": 2083,
-        "bookedMin": 888,
-        "ledgerBookedMin": 858
+        "bookedMin": 798,
+        "ledgerBookedMin": 768
        },
        "unassignedService": {
         "jobs": 0,
@@ -5943,14 +5951,14 @@
      },
      "2026-12-06": {
       "totalAllocatedMin": 1529,
-      "totalBookedMin": 60,
-      "totalLedgerBookedMin": 60,
+      "totalBookedMin": 120,
+      "totalLedgerBookedMin": 120,
       "byBucket": {
        "orders": {
-        "jobs": 0,
+        "jobs": 1,
         "allocatedMin": 459,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
+        "bookedMin": 60,
+        "ledgerBookedMin": 60
        },
        "onFlexService": {
         "jobs": 1,
@@ -6043,8 +6051,8 @@
      },
      "2026-12-10": {
       "totalAllocatedMin": 2469,
-      "totalBookedMin": 18,
-      "totalLedgerBookedMin": 18,
+      "totalBookedMin": 78,
+      "totalLedgerBookedMin": 78,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -6053,10 +6061,10 @@
         "ledgerBookedMin": 18
        },
        "onFlexService": {
-        "jobs": 0,
+        "jobs": 1,
         "allocatedMin": 1185,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
+        "bookedMin": 60,
+        "ledgerBookedMin": 60
        },
        "unassignedService": {
         "jobs": 0,
@@ -6095,8 +6103,8 @@
     "South Charlotte": {
      "2026-12-05": {
       "totalAllocatedMin": 792,
-      "totalBookedMin": 318,
-      "totalLedgerBookedMin": 318,
+      "totalBookedMin": 348,
+      "totalLedgerBookedMin": 348,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6105,10 +6113,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 8,
+        "jobs": 9,
         "allocatedMin": 380,
-        "bookedMin": 318,
-        "ledgerBookedMin": 318
+        "bookedMin": 348,
+        "ledgerBookedMin": 348
        },
        "unassignedService": {
         "jobs": 0,
@@ -6120,8 +6128,8 @@
      },
      "2026-12-06": {
       "totalAllocatedMin": 840,
-      "totalBookedMin": 198,
-      "totalLedgerBookedMin": 198,
+      "totalBookedMin": 408,
+      "totalLedgerBookedMin": 378,
       "byBucket": {
        "orders": {
         "jobs": 2,
@@ -6130,10 +6138,10 @@
         "ledgerBookedMin": 48
        },
        "onFlexService": {
-        "jobs": 4,
+        "jobs": 6,
         "allocatedMin": 403,
-        "bookedMin": 150,
-        "ledgerBookedMin": 150
+        "bookedMin": 360,
+        "ledgerBookedMin": 330
        },
        "unassignedService": {
         "jobs": 0,
@@ -6245,8 +6253,8 @@
      },
      "2026-12-11": {
       "totalAllocatedMin": 432,
-      "totalBookedMin": 0,
-      "totalLedgerBookedMin": 0,
+      "totalBookedMin": 90,
+      "totalLedgerBookedMin": 90,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6255,10 +6263,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 0,
+        "jobs": 1,
         "allocatedMin": 207,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
+        "bookedMin": 90,
+        "ledgerBookedMin": 90
        },
        "unassignedService": {
         "jobs": 0,
@@ -6651,8 +6659,8 @@
      },
      "2026-12-06": {
       "totalAllocatedMin": 960,
-      "totalBookedMin": 624,
-      "totalLedgerBookedMin": 624,
+      "totalBookedMin": 606,
+      "totalLedgerBookedMin": 606,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -6661,10 +6669,10 @@
         "ledgerBookedMin": 30
        },
        "onFlexService": {
-        "jobs": 8,
+        "jobs": 7,
         "allocatedMin": 605,
-        "bookedMin": 594,
-        "ledgerBookedMin": 594
+        "bookedMin": 576,
+        "ledgerBookedMin": 576
        },
        "unassignedService": {
         "jobs": 0,
@@ -6702,7 +6710,7 @@
      "2026-12-08": {
       "totalAllocatedMin": 2064,
       "totalBookedMin": 858,
-      "totalLedgerBookedMin": 858,
+      "totalLedgerBookedMin": 918,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6714,7 +6722,7 @@
         "jobs": 12,
         "allocatedMin": 1300,
         "bookedMin": 858,
-        "ledgerBookedMin": 858
+        "ledgerBookedMin": 918
        },
        "unassignedService": {
         "jobs": 0,
@@ -7089,8 +7097,8 @@
      },
      "2026-12-09": {
       "totalAllocatedMin": 576,
-      "totalBookedMin": 246,
-      "totalLedgerBookedMin": 246,
+      "totalBookedMin": 216,
+      "totalLedgerBookedMin": 216,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -7099,10 +7107,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 7,
+        "jobs": 6,
         "allocatedMin": 276,
-        "bookedMin": 246,
-        "ledgerBookedMin": 246
+        "bookedMin": 216,
+        "ledgerBookedMin": 216
        },
        "unassignedService": {
         "jobs": 0,
@@ -7168,14 +7176,14 @@
  },
  "config": {
   "repossessions": {
-   "New England": 2.8111,
-   "Stone Mountain": 3.7563,
-   "Marietta": 2.1884,
-   "Larchmont": 0.8222,
-   "South Charlotte": 1.0222,
+   "New England": 2.8222,
+   "Stone Mountain": 3.8066,
+   "Marietta": 2.2026,
+   "Larchmont": 0.8444,
+   "South Charlotte": 1.0333,
    "San Jose": 0.6222,
-   "Dallas": 0.5333,
-   "Morrow": 1.4664,
+   "Dallas": 0.5444,
+   "Morrow": 1.4797,
    "El Monte": 0.3556,
    "Richmond": 0.4556,
    "West Nashville": 0.7889
@@ -7242,7 +7250,7 @@
   },
   "orderCapacity": {
    "source": "flexcar.lots (daily_order_capacity, daily_delivery_capacity, max_service_capacity_per_day)",
-   "note": "Static per-lot admin settings, not a per-day series: the same ceiling applies every day of the window. daily_order_capacity is the admin UI's 'Daily Pickup & Swap Capacity', not an all-order ceiling. null means not configured rather than a ceiling of zero. Unrelated to the service-MINUTE allocation in demand.serviceCapacity - different quantities, different units.",
+   "note": "Static per-lot admin settings, not a per-day series: the same ceiling applies to every day of the window. daily_order_capacity is the admin UI's 'Daily Pickup & Swap Capacity', not an all-order ceiling. null means not configured, which is not the same as a ceiling of zero.",
    "bySite": {
     "New England": {
      "pickupSwap": 91,
@@ -7365,14 +7373,14 @@
     },
     "South Charlotte - 8525 South Blvd.": {
      "su": "4da47890",
-     "site": "South Charlotte",
+     "site": "Charlotte",
      "pickupSwap": 37,
      "delivery": 15,
      "service": 11
     },
     "West Nashville - 7008 Westbelt Dr": {
      "su": "520a1018",
-     "site": "West Nashville",
+     "site": "Nashville",
      "pickupSwap": 13,
      "delivery": 14,
      "service": 7
@@ -7400,14 +7408,14 @@
     },
     "Auburn - 525 Washington St": {
      "su": "93dd7580",
-     "site": "New England",
+     "site": "Auburn",
      "pickupSwap": 52,
      "delivery": 5,
      "service": 20
     },
     "Chestnut Hill - 199 Boylston St": {
      "su": "b3b6e1f9",
-     "site": "New England",
+     "site": "Chestnut Hill",
      "pickupSwap": 39,
      "delivery": null,
      "service": null
