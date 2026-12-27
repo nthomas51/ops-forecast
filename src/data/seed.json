@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T17:47:01.476176+00:00",
+  "generated_at": "2026-12-27T21:45:50.294591+00:00",
   "window": {
    "start": "2026-12-28",
    "end": "2027-01-03",
@@ -56,12 +56,12 @@
    "Larchmont",
    "San Jose",
    "Marietta",
-   "Richmond",
    "El Monte",
    "Morrow",
    "Dallas",
-   "West Nashville",
-   "South Charlotte"
+   "Richmond",
+   "South Charlotte",
+   "West Nashville"
   ],
   "bucket_mapping": {
    "Ops Specialist": "opsSpec",
@@ -93,10 +93,11 @@
   },
   "warnings": [
    "Activity type names with stray whitespace (trimmed before matching): 'Parts and Service '",
-   "Unrecognised type_name values bucketed to 'other': Lunch (Ops) \ud83c\udf54 (722.9h); Jump Team (231.2h); Lunch (MC) \ud83c\udf55 (177.5h); Damage Coordinator (109.0h); Bereavement (70.0h); Training (Ops) (43.8h); Coaching (Ops) (2.0h)",
+   "Unrecognised type_name values bucketed to 'other': Lunch (Ops) \ud83c\udf54 (720.4h); Jump Team (231.2h); Lunch (MC) \ud83c\udf55 (177.5h); Damage Coordinator (109.0h); Bereavement (70.0h); Training (Ops) (43.8h); Ops Shuttling/Traveling (8.0h); Coaching (Ops) (2.0h)",
    "'Bereavement' is time off but falls to 'other' by rule, inflating coverage: Stone Mountain 70.0h",
+   "capacity_bookings canary (UnassignedService): network short 5.3%",
    "No flexcar.service_capacities rows for the whole window (emitted null, not zero): El Monte",
-   "Repossession cases skipped (unmapped lot / unmodelled market): 3 of 1250 - 0 Crossings Blvd x1, Seaport - 525 E St x1, no-lot x1",
+   "Repossession cases skipped (unmapped lot / unmodelled market): 3 of 1252 - 0 Crossings Blvd x1, Seaport - 525 E St x1, no-lot x1",
    "config.orderCapacity: El Monte has no lot configuring delivery - emitted null, not 0",
    "config.orderCapacity: El Monte has no lot configuring service - emitted null, not 0",
    "config.orderCapacity: New England delivery total is partial (1 of 2 lots set a value)",
@@ -317,20 +318,21 @@
   "Stone Mountain": {
    "2026-12-28": {
     "byBucket": {
-     "opsSpec": 72.0,
+     "opsSpec": 68.0,
      "mcMea": 43.5,
      "flp": 0.0,
      "techA": 12.75,
      "techB": 8.0,
      "techC": 135.8,
-     "other": 133.0
+     "other": 141.0
     },
     "byType": {
      "BOH Coordinator": 24.5,
      "Lunch (MC) \ud83c\udf55": 4.0,
      "Lunch (Ops) \ud83c\udf54": 29.5,
      "Jump Team": 37.25,
-     "Ops Specialist": 72.0,
+     "Ops Specialist": 68.0,
+     "Ops Shuttling/Traveling": 8.0,
      "Member Experience": 43.5,
      "FOH Manager": 8.0,
      "On Flex Coordinator": 7.5,
@@ -490,7 +492,7 @@
      "techA": 0.0,
      "techB": 8.0,
      "techC": 88.0,
-     "other": 31.75
+     "other": 47.75
     },
     "byType": {
      "FLP": 8.25,
@@ -498,6 +500,8 @@
      "Ops Specialist": 72.0,
      "Lunch (Ops) \ud83c\udf54": 18.75,
      "Member Experience": 52.25,
+     "On Flex Coordinator": 8.0,
+     "Parts and Service": 8.0,
      "Ops Tech B": 8.0,
      "Ops Tech C": 88.0,
      "Jump Team": 9.0
@@ -838,12 +842,12 @@
      "flp": 0.0,
      "techA": 8.0,
      "techB": 8.0,
-     "techC": 23.0,
-     "other": 37.5
+     "techC": 23.5,
+     "other": 37.0
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 7.5,
+     "Lunch (Ops) \ud83c\udf54": 7.0,
      "Damage Coordinator": 4.0,
      "Ops Specialist": 40.0,
      "Member Experience": 26.0,
@@ -851,7 +855,7 @@
      "Parts and Service": 8.0,
      "Service Manager": 8.5,
      "Ops Tech B": 8.0,
-     "Ops Tech C": 23.0,
+     "Ops Tech C": 23.5,
      "Ops Tech A": 8.0
     }
    },
@@ -862,15 +866,42 @@
      "flp": 0.0,
      "techA": 16.0,
      "techB": 23.0,
-     "techC": 30.5,
-     "other": 85.25
+     "techC": 31.0,
+     "other": 84.75
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 13.5,
+     "Lunch (Ops) \ud83c\udf54": 13.0,
      "Damage Coordinator": 4.0,
      "Ops Specialist": 72.0,
      "Member Experience": 34.75,
+     "Lunch (MC) \ud83c\udf55": 2.5,
+     "Service Coordinator": 8.0,
+     "FOH Manager": 8.75,
+     "On Flex Coordinator": 8.0,
+     "Parts and Service": 16.0,
+     "Service Manager": 8.5,
+     "Ops Tech B": 23.0,
+     "Ops Tech A": 16.0,
+     "Ops Tech C": 31.0,
+     "BOH Manager": 8.0
+    }
+   },
+   "2026-12-30": {
+    "byBucket": {
+     "opsSpec": 80.0,
+     "mcMea": 34.5,
+     "flp": 0.0,
+     "techA": 16.0,
+     "techB": 23.0,
+     "techC": 30.5,
+     "other": 80.75
+    },
+    "byType": {
+     "BOH Coordinator": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 13.0,
+     "Ops Specialist": 80.0,
+     "Member Experience": 34.5,
      "Lunch (MC) \ud83c\udf55": 2.5,
      "Service Coordinator": 8.0,
      "FOH Manager": 8.75,
@@ -883,33 +914,6 @@
      "BOH Manager": 8.0
     }
    },
-   "2026-12-30": {
-    "byBucket": {
-     "opsSpec": 80.0,
-     "mcMea": 34.5,
-     "flp": 0.0,
-     "techA": 16.0,
-     "techB": 23.0,
-     "techC": 30.0,
-     "other": 81.25
-    },
-    "byType": {
-     "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 13.5,
-     "Ops Specialist": 80.0,
-     "Member Experience": 34.5,
-     "Lunch (MC) \ud83c\udf55": 2.5,
-     "Service Coordinator": 8.0,
-     "FOH Manager": 8.75,
-     "On Flex Coordinator": 8.0,
-     "Parts and Service": 16.0,
-     "Service Manager": 8.5,
-     "Ops Tech B": 23.0,
-     "Ops Tech A": 16.0,
-     "Ops Tech C": 30.0,
-     "BOH Manager": 8.0
-    }
-   },
    "2026-12-31": {
     "byBucket": {
      "opsSpec": 80.0,
@@ -917,12 +921,12 @@
      "flp": 0.0,
      "techA": 16.0,
      "techB": 23.0,
-     "techC": 38.5,
-     "other": 90.25
+     "techC": 39.0,
+     "other": 89.75
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 14.5,
+     "Lunch (Ops) \ud83c\udf54": 14.0,
      "Damage Coordinator": 8.0,
      "Ops Specialist": 80.0,
      "Member Experience": 34.5,
@@ -934,7 +938,7 @@
      "Service Manager": 8.5,
      "Ops Tech B": 23.0,
      "Ops Tech A": 16.0,
-     "Ops Tech C": 38.5,
+     "Ops Tech C": 39.0,
      "BOH Manager": 8.0
     }
    },
@@ -994,182 +998,20 @@
      "flp": 0.0,
      "techA": 8.0,
      "techB": 7.5,
-     "techC": 31.0,
-     "other": 34.0
+     "techC": 31.5,
+     "other": 33.5
     },
     "byType": {
      "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 7.5,
      "Ops Specialist": 48.0,
      "Member Experience": 26.0,
      "Lunch (MC) \ud83c\udf55": 1.5,
      "Parts and Service": 8.0,
      "Service Manager": 8.5,
-     "Ops Tech C": 31.0,
+     "Ops Tech C": 31.5,
      "Ops Tech A": 8.0,
      "Ops Tech B": 7.5
-    }
-   }
-  },
-  "Richmond": {
-   "2026-12-28": {
-    "byBucket": {
-     "opsSpec": 8.0,
-     "mcMea": 16.0,
-     "flp": 0.0,
-     "techA": 8.0,
-     "techB": 0.0,
-     "techC": 8.5,
-     "other": 36.5
-    },
-    "byType": {
-     "Ops Specialist": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 4.0,
-     "Member Experience": 16.0,
-     "Lunch (MC) \ud83c\udf55": 1.0,
-     "BOH Manager": 8.0,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech C": 8.5,
-     "Ops Tech A": 8.0,
-     "BOH Coordinator": 8.0
-    }
-   },
-   "2026-12-29": {
-    "byBucket": {
-     "opsSpec": 24.0,
-     "mcMea": 16.0,
-     "flp": 0.0,
-     "techA": 8.0,
-     "techB": 0.0,
-     "techC": 17.0,
-     "other": 56.0
-    },
-    "byType": {
-     "Ops Specialist": 24.0,
-     "Lunch (Ops) \ud83c\udf54": 7.5,
-     "Member Experience": 16.0,
-     "Lunch (MC) \ud83c\udf55": 1.0,
-     "FOH Manager": 8.0,
-     "On Flex Coordinator": 8.0,
-     "BOH Manager": 8.0,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech C": 17.0,
-     "Ops Tech A": 8.0,
-     "BOH Coordinator": 8.0
-    }
-   },
-   "2026-12-30": {
-    "byBucket": {
-     "opsSpec": 16.0,
-     "mcMea": 16.0,
-     "flp": 0.0,
-     "techA": 8.0,
-     "techB": 0.0,
-     "techC": 17.0,
-     "other": 55.5
-    },
-    "byType": {
-     "Ops Specialist": 16.0,
-     "Lunch (Ops) \ud83c\udf54": 7.0,
-     "Member Experience": 16.0,
-     "Lunch (MC) \ud83c\udf55": 1.0,
-     "FOH Manager": 8.0,
-     "On Flex Coordinator": 8.0,
-     "BOH Manager": 8.0,
-     "Parts and Service": 7.5,
-     "Service Manager": 8.0,
-     "Ops Tech C": 17.0,
-     "Ops Tech A": 8.0,
-     "BOH Coordinator": 8.0
-    }
-   },
-   "2026-12-31": {
-    "byBucket": {
-     "opsSpec": 24.0,
-     "mcMea": 24.0,
-     "flp": 0.0,
-     "techA": 8.0,
-     "techB": 0.0,
-     "techC": 17.0,
-     "other": 48.5
-    },
-    "byType": {
-     "Ops Specialist": 24.0,
-     "Lunch (Ops) \ud83c\udf54": 7.0,
-     "Member Experience": 24.0,
-     "Lunch (MC) \ud83c\udf55": 1.5,
-     "FOH Manager": 8.0,
-     "On Flex Coordinator": 8.0,
-     "BOH Manager": 8.0,
-     "Service Manager": 8.0,
-     "Ops Tech C": 17.0,
-     "Ops Tech A": 8.0,
-     "BOH Coordinator": 8.0
-    }
-   },
-   "2027-01-01": {
-    "byBucket": {
-     "opsSpec": 16.0,
-     "mcMea": 24.0,
-     "flp": 0.0,
-     "techA": 8.0,
-     "techB": 0.0,
-     "techC": 8.5,
-     "other": 30.0
-    },
-    "byType": {
-     "Ops Specialist": 16.0,
-     "Lunch (Ops) \ud83c\udf54": 4.5,
-     "Member Experience": 24.0,
-     "Lunch (MC) \ud83c\udf55": 1.5,
-     "FOH Manager": 8.0,
-     "On Flex Coordinator": 8.0,
-     "Service Manager": 8.0,
-     "Ops Tech A": 8.0,
-     "Ops Tech C": 8.5
-    }
-   },
-   "2027-01-02": {
-    "byBucket": {
-     "opsSpec": 16.0,
-     "mcMea": 16.5,
-     "flp": 0.0,
-     "techA": 0.0,
-     "techB": 0.0,
-     "techC": 8.0,
-     "other": 28.5
-    },
-    "byType": {
-     "Ops Specialist": 16.0,
-     "Lunch (Ops) \ud83c\udf54": 4.0,
-     "Member Experience": 16.5,
-     "Lunch (MC) \ud83c\udf55": 1.0,
-     "FOH Manager": 8.0,
-     "On Flex Coordinator": 8.0,
-     "Parts and Service": 7.5,
-     "Ops Tech C": 8.0
-    }
-   },
-   "2027-01-03": {
-    "byBucket": {
-     "opsSpec": 16.0,
-     "mcMea": 16.0,
-     "flp": 0.0,
-     "techA": 0.0,
-     "techB": 0.0,
-     "techC": 8.0,
-     "other": 19.5
-    },
-    "byType": {
-     "Ops Specialist": 16.0,
-     "Lunch (Ops) \ud83c\udf54": 3.0,
-     "Member Experience": 16.0,
-     "Lunch (MC) \ud83c\udf55": 1.0,
-     "BOH Manager": 8.0,
-     "Parts and Service": 7.5,
-     "Ops Tech C": 8.0
     }
    }
   },
@@ -1606,141 +1448,165 @@
     }
    }
   },
-  "West Nashville": {
+  "Richmond": {
    "2026-12-28": {
     "byBucket": {
-     "opsSpec": 7.5,
-     "mcMea": 7.5,
+     "opsSpec": 8.0,
+     "mcMea": 16.0,
      "flp": 0.0,
-     "techA": 0.0,
-     "techB": 7.5,
-     "techC": 0.0,
-     "other": 10.0
+     "techA": 8.0,
+     "techB": 0.0,
+     "techC": 8.5,
+     "other": 36.5
     },
     "byType": {
-     "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 1.5,
-     "Ops Specialist": 7.5,
-     "Member Experience": 7.5,
-     "Lunch (MC) \ud83c\udf55": 0.5,
-     "Ops Tech B": 7.5
+     "Ops Specialist": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 4.0,
+     "Member Experience": 16.0,
+     "Lunch (MC) \ud83c\udf55": 1.0,
+     "BOH Manager": 8.0,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0,
+     "Ops Tech C": 8.5,
+     "Ops Tech A": 8.0,
+     "BOH Coordinator": 8.0
     }
    },
    "2026-12-29": {
     "byBucket": {
-     "opsSpec": 15.0,
-     "mcMea": 14.0,
+     "opsSpec": 24.0,
+     "mcMea": 16.0,
      "flp": 0.0,
-     "techA": 0.0,
-     "techB": 7.5,
-     "techC": 7.5,
-     "other": 11.5
+     "techA": 8.0,
+     "techB": 0.0,
+     "techC": 17.0,
+     "other": 56.0
     },
     "byType": {
-     "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 2.5,
-     "Ops Specialist": 15.0,
-     "Member Experience": 14.0,
+     "Ops Specialist": 24.0,
+     "Lunch (Ops) \ud83c\udf54": 7.5,
+     "Member Experience": 16.0,
      "Lunch (MC) \ud83c\udf55": 1.0,
-     "Ops Tech B": 7.5,
-     "Ops Tech C": 7.5
+     "FOH Manager": 8.0,
+     "On Flex Coordinator": 8.0,
+     "BOH Manager": 8.0,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0,
+     "Ops Tech C": 17.0,
+     "Ops Tech A": 8.0,
+     "BOH Coordinator": 8.0
     }
    },
    "2026-12-30": {
     "byBucket": {
-     "opsSpec": 15.0,
-     "mcMea": 14.0,
+     "opsSpec": 16.0,
+     "mcMea": 16.0,
      "flp": 0.0,
-     "techA": 0.0,
-     "techB": 7.5,
-     "techC": 7.5,
-     "other": 12.5
+     "techA": 8.0,
+     "techB": 0.0,
+     "techC": 17.0,
+     "other": 55.5
     },
     "byType": {
-     "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 2.5,
-     "Ops Specialist": 15.0,
-     "Member Experience": 14.0,
+     "Ops Specialist": 16.0,
+     "Lunch (Ops) \ud83c\udf54": 7.0,
+     "Member Experience": 16.0,
      "Lunch (MC) \ud83c\udf55": 1.0,
-     "Coaching (Ops)": 1.0,
-     "Ops Tech B": 7.5,
-     "Ops Tech C": 7.5
+     "FOH Manager": 8.0,
+     "On Flex Coordinator": 8.0,
+     "BOH Manager": 8.0,
+     "Parts and Service": 7.5,
+     "Service Manager": 8.0,
+     "Ops Tech C": 17.0,
+     "Ops Tech A": 8.0,
+     "BOH Coordinator": 8.0
     }
    },
    "2026-12-31": {
     "byBucket": {
-     "opsSpec": 14.0,
-     "mcMea": 15.0,
+     "opsSpec": 24.0,
+     "mcMea": 24.0,
      "flp": 0.0,
-     "techA": 0.0,
-     "techB": 7.5,
-     "techC": 7.5,
-     "other": 12.5
+     "techA": 8.0,
+     "techB": 0.0,
+     "techC": 17.0,
+     "other": 48.5
     },
     "byType": {
-     "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 2.5,
-     "Ops Specialist": 14.0,
-     "Coaching (Ops)": 1.0,
-     "Member Experience": 15.0,
-     "Lunch (MC) \ud83c\udf55": 1.0,
-     "Ops Tech B": 7.5,
-     "Ops Tech C": 7.5
+     "Ops Specialist": 24.0,
+     "Lunch (Ops) \ud83c\udf54": 7.0,
+     "Member Experience": 24.0,
+     "Lunch (MC) \ud83c\udf55": 1.5,
+     "FOH Manager": 8.0,
+     "On Flex Coordinator": 8.0,
+     "BOH Manager": 8.0,
+     "Service Manager": 8.0,
+     "Ops Tech C": 17.0,
+     "Ops Tech A": 8.0,
+     "BOH Coordinator": 8.0
     }
    },
    "2027-01-01": {
     "byBucket": {
-     "opsSpec": 7.5,
-     "mcMea": 7.5,
+     "opsSpec": 16.0,
+     "mcMea": 24.0,
      "flp": 0.0,
-     "techA": 0.0,
+     "techA": 8.0,
      "techB": 0.0,
-     "techC": 7.5,
-     "other": 1.5
+     "techC": 8.5,
+     "other": 30.0
     },
     "byType": {
-     "Ops Specialist": 7.5,
-     "Lunch (Ops) \ud83c\udf54": 1.0,
-     "Member Experience": 7.5,
-     "Lunch (MC) \ud83c\udf55": 0.5,
-     "Ops Tech C": 7.5
+     "Ops Specialist": 16.0,
+     "Lunch (Ops) \ud83c\udf54": 4.5,
+     "Member Experience": 24.0,
+     "Lunch (MC) \ud83c\udf55": 1.5,
+     "FOH Manager": 8.0,
+     "On Flex Coordinator": 8.0,
+     "Service Manager": 8.0,
+     "Ops Tech A": 8.0,
+     "Ops Tech C": 8.5
     }
    },
    "2027-01-02": {
     "byBucket": {
-     "opsSpec": 7.5,
-     "mcMea": 7.5,
+     "opsSpec": 16.0,
+     "mcMea": 16.5,
      "flp": 0.0,
      "techA": 0.0,
      "techB": 0.0,
-     "techC": 7.5,
-     "other": 1.5
+     "techC": 8.0,
+     "other": 28.5
     },
     "byType": {
-     "Ops Specialist": 7.5,
-     "Lunch (Ops) \ud83c\udf54": 1.0,
-     "Member Experience": 7.5,
-     "Lunch (MC) \ud83c\udf55": 0.5,
-     "Ops Tech C": 7.5
+     "Ops Specialist": 16.0,
+     "Lunch (Ops) \ud83c\udf54": 4.0,
+     "Member Experience": 16.5,
+     "Lunch (MC) \ud83c\udf55": 1.0,
+     "FOH Manager": 8.0,
+     "On Flex Coordinator": 8.0,
+     "Parts and Service": 7.5,
+     "Ops Tech C": 8.0
     }
    },
    "2027-01-03": {
     "byBucket": {
-     "opsSpec": 7.5,
-     "mcMea": 7.5,
+     "opsSpec": 16.0,
+     "mcMea": 16.0,
      "flp": 0.0,
      "techA": 0.0,
-     "techB": 7.5,
-     "techC": 0.0,
-     "other": 10.0
+     "techB": 0.0,
+     "techC": 8.0,
+     "other": 19.5
     },
     "byType": {
-     "BOH Coordinator": 8.0,
-     "Lunch (Ops) \ud83c\udf54": 1.5,
-     "Ops Specialist": 7.5,
-     "Member Experience": 7.5,
-     "Lunch (MC) \ud83c\udf55": 0.5,
-     "Ops Tech B": 7.5
+     "Ops Specialist": 16.0,
+     "Lunch (Ops) \ud83c\udf54": 3.0,
+     "Member Experience": 16.0,
+     "Lunch (MC) \ud83c\udf55": 1.0,
+     "BOH Manager": 8.0,
+     "Parts and Service": 7.5,
+     "Ops Tech C": 8.0
     }
    }
   },
@@ -1901,6 +1767,144 @@
      "Ops Tech C": 7.5
     }
    }
+  },
+  "West Nashville": {
+   "2026-12-28": {
+    "byBucket": {
+     "opsSpec": 7.5,
+     "mcMea": 7.5,
+     "flp": 0.0,
+     "techA": 0.0,
+     "techB": 7.5,
+     "techC": 0.0,
+     "other": 10.0
+    },
+    "byType": {
+     "BOH Coordinator": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 1.5,
+     "Ops Specialist": 7.5,
+     "Member Experience": 7.5,
+     "Lunch (MC) \ud83c\udf55": 0.5,
+     "Ops Tech B": 7.5
+    }
+   },
+   "2026-12-29": {
+    "byBucket": {
+     "opsSpec": 15.0,
+     "mcMea": 14.0,
+     "flp": 0.0,
+     "techA": 0.0,
+     "techB": 7.5,
+     "techC": 7.5,
+     "other": 11.5
+    },
+    "byType": {
+     "BOH Coordinator": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 2.5,
+     "Ops Specialist": 15.0,
+     "Member Experience": 14.0,
+     "Lunch (MC) \ud83c\udf55": 1.0,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 7.5
+    }
+   },
+   "2026-12-30": {
+    "byBucket": {
+     "opsSpec": 15.0,
+     "mcMea": 14.0,
+     "flp": 0.0,
+     "techA": 0.0,
+     "techB": 7.5,
+     "techC": 7.5,
+     "other": 12.5
+    },
+    "byType": {
+     "BOH Coordinator": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 2.5,
+     "Ops Specialist": 15.0,
+     "Member Experience": 14.0,
+     "Lunch (MC) \ud83c\udf55": 1.0,
+     "Coaching (Ops)": 1.0,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 7.5
+    }
+   },
+   "2026-12-31": {
+    "byBucket": {
+     "opsSpec": 14.0,
+     "mcMea": 15.0,
+     "flp": 0.0,
+     "techA": 0.0,
+     "techB": 7.5,
+     "techC": 7.5,
+     "other": 12.5
+    },
+    "byType": {
+     "BOH Coordinator": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 2.5,
+     "Ops Specialist": 14.0,
+     "Coaching (Ops)": 1.0,
+     "Member Experience": 15.0,
+     "Lunch (MC) \ud83c\udf55": 1.0,
+     "Ops Tech B": 7.5,
+     "Ops Tech C": 7.5
+    }
+   },
+   "2027-01-01": {
+    "byBucket": {
+     "opsSpec": 7.5,
+     "mcMea": 7.5,
+     "flp": 0.0,
+     "techA": 0.0,
+     "techB": 0.0,
+     "techC": 7.5,
+     "other": 1.5
+    },
+    "byType": {
+     "Ops Specialist": 7.5,
+     "Lunch (Ops) \ud83c\udf54": 1.0,
+     "Member Experience": 7.5,
+     "Lunch (MC) \ud83c\udf55": 0.5,
+     "Ops Tech C": 7.5
+    }
+   },
+   "2027-01-02": {
+    "byBucket": {
+     "opsSpec": 7.5,
+     "mcMea": 7.5,
+     "flp": 0.0,
+     "techA": 0.0,
+     "techB": 0.0,
+     "techC": 7.5,
+     "other": 1.5
+    },
+    "byType": {
+     "Ops Specialist": 7.5,
+     "Lunch (Ops) \ud83c\udf54": 1.0,
+     "Member Experience": 7.5,
+     "Lunch (MC) \ud83c\udf55": 0.5,
+     "Ops Tech C": 7.5
+    }
+   },
+   "2027-01-03": {
+    "byBucket": {
+     "opsSpec": 7.5,
+     "mcMea": 7.5,
+     "flp": 0.0,
+     "techA": 0.0,
+     "techB": 7.5,
+     "techC": 0.0,
+     "other": 10.0
+    },
+    "byType": {
+     "BOH Coordinator": 8.0,
+     "Lunch (Ops) \ud83c\udf54": 1.5,
+     "Ops Specialist": 7.5,
+     "Member Experience": 7.5,
+     "Lunch (MC) \ud83c\udf55": 0.5,
+     "Ops Tech B": 7.5
+    }
+   }
   }
  },
  "timeOff": {
@@ -1949,15 +1953,6 @@
    "2027-01-02": 8.5,
    "2027-01-03": 9.5
   },
-  "Richmond": {
-   "2026-12-28": 8.5,
-   "2026-12-29": 17.0,
-   "2026-12-30": 17.75,
-   "2026-12-31": 8.5,
-   "2027-01-01": 0.0,
-   "2027-01-02": 0.0,
-   "2027-01-03": 0.0
-  },
   "El Monte": {
    "2026-12-28": 0.0,
    "2026-12-29": 0.0,
@@ -1985,6 +1980,24 @@
    "2027-01-02": 0.0,
    "2027-01-03": 0.0
   },
+  "Richmond": {
+   "2026-12-28": 8.5,
+   "2026-12-29": 17.0,
+   "2026-12-30": 17.75,
+   "2026-12-31": 8.5,
+   "2027-01-01": 0.0,
+   "2027-01-02": 0.0,
+   "2027-01-03": 0.0
+  },
+  "South Charlotte": {
+   "2026-12-28": 8.5,
+   "2026-12-29": 0.0,
+   "2026-12-30": 0.0,
+   "2026-12-31": 26.5,
+   "2027-01-01": 0.0,
+   "2027-01-02": 0.0,
+   "2027-01-03": 0.0
+  },
   "West Nashville": {
    "2026-12-28": 0.0,
    "2026-12-29": 0.0,
@@ -1993,15 +2006,6 @@
    "2027-01-01": 0.0,
    "2027-01-02": 0.0,
    "2027-01-03": 0.0
-  },
-  "South Charlotte": {
-   "2026-12-28": 17.0,
-   "2026-12-29": 8.5,
-   "2026-12-30": 0.0,
-   "2026-12-31": 26.5,
-   "2027-01-01": 8.5,
-   "2027-01-02": 8.5,
-   "2027-01-03": 8.5
   }
  },
  "nonTask": {
@@ -2050,15 +2054,6 @@
    "2027-01-02": 0.0,
    "2027-01-03": 0.0
   },
-  "Richmond": {
-   "2026-12-28": 0.0,
-   "2026-12-29": 0.0,
-   "2026-12-30": 0.0,
-   "2026-12-31": 0.0,
-   "2027-01-01": 0.0,
-   "2027-01-02": 0.0,
-   "2027-01-03": 0.0
-  },
   "El Monte": {
    "2026-12-28": 0.0,
    "2026-12-29": 0.0,
@@ -2086,7 +2081,7 @@
    "2027-01-02": 0.0,
    "2027-01-03": 0.0
   },
-  "West Nashville": {
+  "Richmond": {
    "2026-12-28": 0.0,
    "2026-12-29": 0.0,
    "2026-12-30": 0.0,
@@ -2103,6 +2098,15 @@
    "2027-01-01": 0.0,
    "2027-01-02": 0.0,
    "2027-01-03": 0.0
+  },
+  "West Nashville": {
+   "2026-12-28": 0.0,
+   "2026-12-29": 0.0,
+   "2026-12-30": 0.0,
+   "2026-12-31": 0.0,
+   "2027-01-01": 0.0,
+   "2027-01-02": 0.0,
+   "2027-01-03": 0.0
   }
  },
  "demand": {
@@ -2110,13 +2114,13 @@
    "New England": {
     "2026-12-28": {
      "Pickup": 16,
-     "Swap": 7,
+     "Swap": 6,
      "Delivery": 0,
-     "Return": 5
+     "Return": 7
     },
     "2026-12-29": {
      "Pickup": 17,
-     "Swap": 9,
+     "Swap": 11,
      "Delivery": 1,
      "Return": 6
     },
@@ -2128,7 +2132,7 @@
     },
     "2026-12-31": {
      "Pickup": 7,
-     "Swap": 9,
+     "Swap": 10,
      "Delivery": 1,
      "Return": 7
     },
@@ -2156,7 +2160,7 @@
      "Pickup": 10,
      "Swap": 7,
      "Delivery": 0,
-     "Return": 1
+     "Return": 2
     },
     "2026-12-29": {
      "Pickup": 14,
@@ -2165,14 +2169,14 @@
      "Return": 3
     },
     "2026-12-30": {
-     "Pickup": 8,
-     "Swap": 7,
+     "Pickup": 12,
+     "Swap": 9,
      "Delivery": 0,
      "Return": 2
     },
     "2026-12-31": {
-     "Pickup": 6,
-     "Swap": 5,
+     "Pickup": 5,
+     "Swap": 6,
      "Delivery": 0,
      "Return": 1
     },
@@ -2184,9 +2188,9 @@
     },
     "2027-01-02": {
      "Pickup": 0,
-     "Swap": 2,
+     "Swap": 3,
      "Delivery": 0,
-     "Return": 1
+     "Return": 2
     },
     "2027-01-03": {
      "Pickup": 2,
@@ -2197,8 +2201,8 @@
    },
    "Larchmont": {
     "2026-12-28": {
-     "Pickup": 11,
-     "Swap": 1,
+     "Pickup": 12,
+     "Swap": 2,
      "Delivery": 0,
      "Return": 3
     },
@@ -2209,16 +2213,16 @@
      "Return": 2
     },
     "2026-12-30": {
-     "Pickup": 13,
+     "Pickup": 12,
      "Swap": 0,
      "Delivery": 0,
      "Return": 6
     },
     "2026-12-31": {
-     "Pickup": 3,
+     "Pickup": 4,
      "Swap": 1,
      "Delivery": 0,
-     "Return": 1
+     "Return": 2
     },
     "2027-01-01": {
      "Pickup": 1,
@@ -2228,7 +2232,7 @@
     },
     "2027-01-02": {
      "Pickup": 4,
-     "Swap": 0,
+     "Swap": 1,
      "Delivery": 0,
      "Return": 0
     },
@@ -2247,20 +2251,20 @@
      "Return": 4
     },
     "2026-12-29": {
-     "Pickup": 9,
+     "Pickup": 10,
      "Swap": 3,
      "Delivery": 0,
      "Return": 1
     },
     "2026-12-30": {
      "Pickup": 7,
-     "Swap": 2,
+     "Swap": 3,
      "Delivery": 0,
      "Return": 2
     },
     "2026-12-31": {
-     "Pickup": 2,
-     "Swap": 1,
+     "Pickup": 4,
+     "Swap": 2,
      "Delivery": 0,
      "Return": 2
     },
@@ -2268,16 +2272,16 @@
      "Pickup": 5,
      "Swap": 0,
      "Delivery": 0,
-     "Return": 0
+     "Return": 1
     },
     "2027-01-02": {
-     "Pickup": 3,
+     "Pickup": 4,
      "Swap": 1,
      "Delivery": 0,
      "Return": 1
     },
     "2027-01-03": {
-     "Pickup": 5,
+     "Pickup": 6,
      "Swap": 0,
      "Delivery": 0,
      "Return": 1
@@ -2297,13 +2301,13 @@
      "Return": 2
     },
     "2026-12-30": {
-     "Pickup": 5,
+     "Pickup": 6,
      "Swap": 5,
      "Delivery": 0,
-     "Return": 2
+     "Return": 3
     },
     "2026-12-31": {
-     "Pickup": 1,
+     "Pickup": 2,
      "Swap": 0,
      "Delivery": 0,
      "Return": 4
@@ -2325,64 +2329,20 @@
      "Swap": 0,
      "Delivery": 0,
      "Return": 3
-    }
-   },
-   "Richmond": {
-    "2026-12-28": {
-     "Pickup": 7,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 3
-    },
-    "2026-12-29": {
-     "Pickup": 5,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 2
-    },
-    "2026-12-30": {
-     "Pickup": 3,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 1
-    },
-    "2026-12-31": {
-     "Pickup": 1,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 2
-    },
-    "2027-01-01": {
-     "Pickup": 1,
-     "Swap": 1,
-     "Delivery": 0,
-     "Return": 1
-    },
-    "2027-01-02": {
-     "Pickup": 0,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 2
-    },
-    "2027-01-03": {
-     "Pickup": 2,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 2
     }
    },
    "El Monte": {
     "2026-12-28": {
      "Pickup": 9,
-     "Swap": 1,
-     "Delivery": 0,
-     "Return": 1
-    },
-    "2026-12-29": {
-     "Pickup": 7,
-     "Swap": 0,
+     "Swap": 2,
      "Delivery": 0,
      "Return": 0
+    },
+    "2026-12-29": {
+     "Pickup": 8,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 1
     },
     "2026-12-30": {
      "Pickup": 2,
@@ -2397,19 +2357,19 @@
      "Return": 1
     },
     "2027-01-01": {
-     "Pickup": 2,
+     "Pickup": 3,
      "Swap": 0,
      "Delivery": 0,
      "Return": 0
     },
     "2027-01-02": {
-     "Pickup": 0,
+     "Pickup": 1,
      "Swap": 1,
      "Delivery": 0,
      "Return": 1
     },
     "2027-01-03": {
-     "Pickup": 3,
+     "Pickup": 4,
      "Swap": 0,
      "Delivery": 0,
      "Return": 1
@@ -2420,7 +2380,7 @@
      "Pickup": 2,
      "Swap": 2,
      "Delivery": 0,
-     "Return": 2
+     "Return": 3
     },
     "2026-12-29": {
      "Pickup": 2,
@@ -2429,7 +2389,7 @@
      "Return": 4
     },
     "2026-12-30": {
-     "Pickup": 2,
+     "Pickup": 3,
      "Swap": 2,
      "Delivery": 0,
      "Return": 1
@@ -2438,7 +2398,7 @@
      "Pickup": 4,
      "Swap": 1,
      "Delivery": 0,
-     "Return": 4
+     "Return": 6
     },
     "2027-01-01": {
      "Pickup": 1,
@@ -2470,11 +2430,11 @@
      "Pickup": 4,
      "Swap": 0,
      "Delivery": 0,
-     "Return": 1
+     "Return": 3
     },
     "2026-12-30": {
      "Pickup": 5,
-     "Swap": 1,
+     "Swap": 2,
      "Delivery": 0,
      "Return": 0
     },
@@ -2482,7 +2442,7 @@
      "Pickup": 5,
      "Swap": 0,
      "Delivery": 0,
-     "Return": 0
+     "Return": 1
     },
     "2027-01-01": {
      "Pickup": 2,
@@ -2492,12 +2452,100 @@
     },
     "2027-01-02": {
      "Pickup": 3,
+     "Swap": 1,
+     "Delivery": 0,
+     "Return": 0
+    },
+    "2027-01-03": {
+     "Pickup": 1,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 0
+    }
+   },
+   "Richmond": {
+    "2026-12-28": {
+     "Pickup": 6,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 2
+    },
+    "2026-12-29": {
+     "Pickup": 5,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 3
+    },
+    "2026-12-30": {
+     "Pickup": 3,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 1
+    },
+    "2026-12-31": {
+     "Pickup": 1,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 2
+    },
+    "2027-01-01": {
+     "Pickup": 1,
+     "Swap": 1,
+     "Delivery": 0,
+     "Return": 1
+    },
+    "2027-01-02": {
+     "Pickup": 0,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 2
+    },
+    "2027-01-03": {
+     "Pickup": 2,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 2
+    }
+   },
+   "South Charlotte": {
+    "2026-12-28": {
+     "Pickup": 4,
+     "Swap": 1,
+     "Delivery": 0,
+     "Return": 2
+    },
+    "2026-12-29": {
+     "Pickup": 3,
+     "Swap": 1,
+     "Delivery": 0,
+     "Return": 0
+    },
+    "2026-12-30": {
+     "Pickup": 2,
+     "Swap": 3,
+     "Delivery": 0,
+     "Return": 1
+    },
+    "2026-12-31": {
+     "Pickup": 2,
+     "Swap": 0,
+     "Delivery": 0,
+     "Return": 2
+    },
+    "2027-01-01": {
+     "Pickup": 3,
+     "Swap": 1,
+     "Delivery": 0,
+     "Return": 0
+    },
+    "2027-01-02": {
+     "Pickup": 3,
      "Swap": 0,
      "Delivery": 0,
      "Return": 0
     },
     "2027-01-03": {
-     "Pickup": 2,
+     "Pickup": 0,
      "Swap": 0,
      "Delivery": 0,
      "Return": 0
@@ -2545,50 +2593,6 @@
      "Swap": 0,
      "Delivery": 0,
      "Return": 1
-    }
-   },
-   "South Charlotte": {
-    "2026-12-28": {
-     "Pickup": 4,
-     "Swap": 1,
-     "Delivery": 0,
-     "Return": 0
-    },
-    "2026-12-29": {
-     "Pickup": 3,
-     "Swap": 1,
-     "Delivery": 0,
-     "Return": 0
-    },
-    "2026-12-30": {
-     "Pickup": 2,
-     "Swap": 3,
-     "Delivery": 0,
-     "Return": 1
-    },
-    "2026-12-31": {
-     "Pickup": 1,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 2
-    },
-    "2027-01-01": {
-     "Pickup": 2,
-     "Swap": 1,
-     "Delivery": 0,
-     "Return": 0
-    },
-    "2027-01-02": {
-     "Pickup": 3,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 0
-    },
-    "2027-01-03": {
-     "Pickup": 0,
-     "Swap": 0,
-     "Delivery": 0,
-     "Return": 0
     }
    }
   },
@@ -2642,7 +2646,7 @@
      },
      "2026-12-27": {
       "Pickup": 15,
-      "Swap": 14,
+      "Swap": 13,
       "Delivery": 0,
       "Return": 10
      }
@@ -2729,10 +2733,10 @@
       "Return": 4
      },
      "2026-12-27": {
-      "Pickup": 14,
-      "Swap": 4,
+      "Pickup": 13,
+      "Swap": 3,
       "Delivery": 0,
-      "Return": 8
+      "Return": 7
      }
     },
     "San Jose": {
@@ -2774,7 +2778,7 @@
      },
      "2026-12-27": {
       "Pickup": 13,
-      "Swap": 2,
+      "Swap": 1,
       "Delivery": 0,
       "Return": 5
      }
@@ -2818,53 +2822,9 @@
      },
      "2026-12-27": {
       "Pickup": 13,
-      "Swap": 6,
-      "Delivery": 0,
-      "Return": 6
-     }
-    },
-    "Richmond": {
-     "2026-12-21": {
-      "Pickup": 4,
-      "Swap": 2,
+      "Swap": 7,
       "Delivery": 0,
       "Return": 7
-     },
-     "2026-12-22": {
-      "Pickup": 2,
-      "Swap": 2,
-      "Delivery": 0,
-      "Return": 2
-     },
-     "2026-12-23": {
-      "Pickup": 6,
-      "Swap": 0,
-      "Delivery": 0,
-      "Return": 4
-     },
-     "2026-12-24": {
-      "Pickup": 8,
-      "Swap": 1,
-      "Delivery": 0,
-      "Return": 4
-     },
-     "2026-12-25": {
-      "Pickup": 0,
-      "Swap": 0,
-      "Delivery": 0,
-      "Return": 0
-     },
-     "2026-12-26": {
-      "Pickup": 6,
-      "Swap": 1,
-      "Delivery": 0,
-      "Return": 7
-     },
-     "2026-12-27": {
-      "Pickup": 5,
-      "Swap": 1,
-      "Delivery": 0,
-      "Return": 4
      }
     },
     "El Monte": {
@@ -2906,7 +2866,7 @@
      },
      "2026-12-27": {
       "Pickup": 7,
-      "Swap": 1,
+      "Swap": 0,
       "Delivery": 0,
       "Return": 2
      }
@@ -2946,7 +2906,7 @@
       "Pickup": 10,
       "Swap": 3,
       "Delivery": 0,
-      "Return": 8
+      "Return": 7
      },
      "2026-12-27": {
       "Pickup": 6,
@@ -2994,9 +2954,97 @@
      },
      "2026-12-27": {
       "Pickup": 9,
+      "Swap": 0,
+      "Delivery": 0,
+      "Return": 5
+     }
+    },
+    "Richmond": {
+     "2026-12-21": {
+      "Pickup": 4,
+      "Swap": 2,
+      "Delivery": 0,
+      "Return": 7
+     },
+     "2026-12-22": {
+      "Pickup": 2,
+      "Swap": 2,
+      "Delivery": 0,
+      "Return": 2
+     },
+     "2026-12-23": {
+      "Pickup": 6,
+      "Swap": 0,
+      "Delivery": 0,
+      "Return": 4
+     },
+     "2026-12-24": {
+      "Pickup": 8,
       "Swap": 1,
       "Delivery": 0,
       "Return": 4
+     },
+     "2026-12-25": {
+      "Pickup": 0,
+      "Swap": 0,
+      "Delivery": 0,
+      "Return": 0
+     },
+     "2026-12-26": {
+      "Pickup": 6,
+      "Swap": 1,
+      "Delivery": 0,
+      "Return": 7
+     },
+     "2026-12-27": {
+      "Pickup": 5,
+      "Swap": 1,
+      "Delivery": 0,
+      "Return": 4
+     }
+    },
+    "South Charlotte": {
+     "2026-12-21": {
+      "Pickup": 3,
+      "Swap": 1,
+      "Delivery": 0,
+      "Return": 3
+     },
+     "2026-12-22": {
+      "Pickup": 7,
+      "Swap": 1,
+      "Delivery": 0,
+      "Return": 7
+     },
+     "2026-12-23": {
+      "Pickup": 8,
+      "Swap": 0,
+      "Delivery": 0,
+      "Return": 3
+     },
+     "2026-12-24": {
+      "Pickup": 5,
+      "Swap": 1,
+      "Delivery": 0,
+      "Return": 4
+     },
+     "2026-12-25": {
+      "Pickup": 0,
+      "Swap": 0,
+      "Delivery": 0,
+      "Return": 0
+     },
+     "2026-12-26": {
+      "Pickup": 10,
+      "Swap": 9,
+      "Delivery": 2,
+      "Return": 5
+     },
+     "2026-12-27": {
+      "Pickup": 7,
+      "Swap": 4,
+      "Delivery": 0,
+      "Return": 5
      }
     },
     "West Nashville": {
@@ -3040,51 +3088,7 @@
       "Pickup": 5,
       "Swap": 1,
       "Delivery": 0,
-      "Return": 3
-     }
-    },
-    "South Charlotte": {
-     "2026-12-21": {
-      "Pickup": 3,
-      "Swap": 1,
-      "Delivery": 0,
-      "Return": 3
-     },
-     "2026-12-22": {
-      "Pickup": 7,
-      "Swap": 1,
-      "Delivery": 0,
-      "Return": 7
-     },
-     "2026-12-23": {
-      "Pickup": 8,
-      "Swap": 0,
-      "Delivery": 0,
-      "Return": 3
-     },
-     "2026-12-24": {
-      "Pickup": 5,
-      "Swap": 1,
-      "Delivery": 0,
       "Return": 4
-     },
-     "2026-12-25": {
-      "Pickup": 0,
-      "Swap": 0,
-      "Delivery": 0,
-      "Return": 0
-     },
-     "2026-12-26": {
-      "Pickup": 10,
-      "Swap": 9,
-      "Delivery": 2,
-      "Return": 5
-     },
-     "2026-12-27": {
-      "Pickup": 7,
-      "Swap": 5,
-      "Delivery": 0,
-      "Return": 5
      }
     }
    }
@@ -3101,12 +3105,12 @@
      "sourceEvents": {
       "2026-12-25": 0,
       "2026-12-26": 31,
-      "2026-12-27": 29
+      "2026-12-27": 28
      },
      "impliedCalls": {
       "2026-12-28": 0,
       "2026-12-29": 31,
-      "2026-12-30": 29
+      "2026-12-30": 28
      }
     },
     "Stone Mountain": {
@@ -3125,60 +3129,48 @@
      "sourceEvents": {
       "2026-12-25": 0,
       "2026-12-26": 22,
-      "2026-12-27": 18
+      "2026-12-27": 16
      },
      "impliedCalls": {
       "2026-12-28": 0,
       "2026-12-29": 22,
-      "2026-12-30": 18
+      "2026-12-30": 16
      }
     },
     "San Jose": {
      "sourceEvents": {
       "2026-12-25": 0,
       "2026-12-26": 16,
-      "2026-12-27": 15
+      "2026-12-27": 14
      },
      "impliedCalls": {
       "2026-12-28": 0,
       "2026-12-29": 16,
-      "2026-12-30": 15
+      "2026-12-30": 14
      }
     },
     "Marietta": {
      "sourceEvents": {
       "2026-12-25": 0,
       "2026-12-26": 29,
-      "2026-12-27": 19
+      "2026-12-27": 20
      },
      "impliedCalls": {
       "2026-12-28": 0,
       "2026-12-29": 29,
-      "2026-12-30": 19
-     }
-    },
-    "Richmond": {
-     "sourceEvents": {
-      "2026-12-25": 0,
-      "2026-12-26": 7,
-      "2026-12-27": 6
-     },
-     "impliedCalls": {
-      "2026-12-28": 0,
-      "2026-12-29": 7,
-      "2026-12-30": 6
+      "2026-12-30": 20
      }
     },
     "El Monte": {
      "sourceEvents": {
       "2026-12-25": 0,
       "2026-12-26": 24,
-      "2026-12-27": 8
+      "2026-12-27": 7
      },
      "impliedCalls": {
       "2026-12-28": 0,
       "2026-12-29": 24,
-      "2026-12-30": 8
+      "2026-12-30": 7
      }
     },
     "Morrow": {
@@ -3197,12 +3189,36 @@
      "sourceEvents": {
       "2026-12-25": 0,
       "2026-12-26": 13,
-      "2026-12-27": 10
+      "2026-12-27": 9
      },
      "impliedCalls": {
       "2026-12-28": 0,
       "2026-12-29": 13,
-      "2026-12-30": 10
+      "2026-12-30": 9
+     }
+    },
+    "Richmond": {
+     "sourceEvents": {
+      "2026-12-25": 0,
+      "2026-12-26": 7,
+      "2026-12-27": 6
+     },
+     "impliedCalls": {
+      "2026-12-28": 0,
+      "2026-12-29": 7,
+      "2026-12-30": 6
+     }
+    },
+    "South Charlotte": {
+     "sourceEvents": {
+      "2026-12-25": 0,
+      "2026-12-26": 21,
+      "2026-12-27": 11
+     },
+     "impliedCalls": {
+      "2026-12-28": 0,
+      "2026-12-29": 21,
+      "2026-12-30": 11
      }
     },
     "West Nashville": {
@@ -3215,18 +3231,6 @@
       "2026-12-28": 0,
       "2026-12-29": 4,
       "2026-12-30": 6
-     }
-    },
-    "South Charlotte": {
-     "sourceEvents": {
-      "2026-12-25": 0,
-      "2026-12-26": 21,
-      "2026-12-27": 12
-     },
-     "impliedCalls": {
-      "2026-12-28": 0,
-      "2026-12-29": 21,
-      "2026-12-30": 12
      }
     }
    }
@@ -3292,11 +3296,11 @@
    },
    "Stone Mountain": {
     "2026-12-28": {
-     "activeBookings": 33,
-     "activeEstMin": 1992,
+     "activeBookings": 32,
+     "activeEstMin": 1962,
      "byStatus": {
-      "active": 33,
-      "cancelled": 1
+      "active": 32,
+      "cancelled": 2
      }
     },
     "2026-12-29": {
@@ -3308,26 +3312,26 @@
      }
     },
     "2026-12-30": {
-     "activeBookings": 9,
-     "activeEstMin": 468,
+     "activeBookings": 10,
+     "activeEstMin": 558,
      "byStatus": {
-      "active": 9,
+      "active": 10,
       "cancelled": 0
      }
     },
     "2026-12-31": {
-     "activeBookings": 9,
-     "activeEstMin": 480,
+     "activeBookings": 10,
+     "activeEstMin": 510,
      "byStatus": {
-      "active": 9,
+      "active": 10,
       "cancelled": 0
      }
     },
     "2027-01-01": {
-     "activeBookings": 4,
-     "activeEstMin": 198,
+     "activeBookings": 6,
+     "activeEstMin": 318,
      "byStatus": {
-      "active": 4,
+      "active": 6,
       "cancelled": 0
      }
     },
@@ -3398,20 +3402,20 @@
      }
     },
     "2027-01-03": {
-     "activeBookings": 3,
-     "activeEstMin": 240,
+     "activeBookings": 4,
+     "activeEstMin": 258,
      "byStatus": {
-      "active": 3,
+      "active": 4,
       "cancelled": 0
      }
     }
    },
    "San Jose": {
     "2026-12-28": {
-     "activeBookings": 2,
-     "activeEstMin": 90,
+     "activeBookings": 3,
+     "activeEstMin": 150,
      "byStatus": {
-      "active": 2,
+      "active": 3,
       "cancelled": 0
      }
     },
@@ -3474,10 +3478,10 @@
      }
     },
     "2026-12-29": {
-     "activeBookings": 20,
-     "activeEstMin": 1086,
+     "activeBookings": 21,
+     "activeEstMin": 1116,
      "byStatus": {
-      "active": 20,
+      "active": 21,
       "cancelled": 2
      }
     },
@@ -3498,10 +3502,10 @@
      }
     },
     "2027-01-01": {
-     "activeBookings": 11,
-     "activeEstMin": 774,
+     "activeBookings": 13,
+     "activeEstMin": 864,
      "byStatus": {
-      "active": 11,
+      "active": 13,
       "cancelled": 0
      }
     },
@@ -3518,64 +3522,6 @@
      "activeEstMin": 468,
      "byStatus": {
       "active": 6,
-      "cancelled": 0
-     }
-    }
-   },
-   "Richmond": {
-    "2026-12-28": {
-     "activeBookings": 3,
-     "activeEstMin": 126,
-     "byStatus": {
-      "active": 3,
-      "cancelled": 0
-     }
-    },
-    "2026-12-29": {
-     "activeBookings": 0,
-     "activeEstMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-30": {
-     "activeBookings": 0,
-     "activeEstMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-31": {
-     "activeBookings": 1,
-     "activeEstMin": 30,
-     "byStatus": {
-      "active": 1,
-      "cancelled": 0
-     }
-    },
-    "2027-01-01": {
-     "activeBookings": 0,
-     "activeEstMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-02": {
-     "activeBookings": 1,
-     "activeEstMin": 30,
-     "byStatus": {
-      "active": 1,
-      "cancelled": 0
-     }
-    },
-    "2027-01-03": {
-     "activeBookings": 0,
-     "activeEstMin": 0,
-     "byStatus": {
-      "active": 0,
       "cancelled": 0
      }
     }
@@ -3640,10 +3586,10 @@
    },
    "Morrow": {
     "2026-12-28": {
-     "activeBookings": 10,
-     "activeEstMin": 360,
+     "activeBookings": 9,
+     "activeEstMin": 330,
      "byStatus": {
-      "active": 10,
+      "active": 9,
       "cancelled": 1
      }
     },
@@ -3672,11 +3618,11 @@
      }
     },
     "2027-01-01": {
-     "activeBookings": 10,
-     "activeEstMin": 564,
+     "activeBookings": 12,
+     "activeEstMin": 534,
      "byStatus": {
-      "active": 10,
-      "cancelled": 0
+      "active": 12,
+      "cancelled": 1
      }
     },
     "2027-01-02": {
@@ -3754,6 +3700,122 @@
      }
     }
    },
+   "Richmond": {
+    "2026-12-28": {
+     "activeBookings": 4,
+     "activeEstMin": 156,
+     "byStatus": {
+      "active": 4,
+      "cancelled": 0
+     }
+    },
+    "2026-12-29": {
+     "activeBookings": 1,
+     "activeEstMin": 30,
+     "byStatus": {
+      "active": 1,
+      "cancelled": 0
+     }
+    },
+    "2026-12-30": {
+     "activeBookings": 0,
+     "activeEstMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-31": {
+     "activeBookings": 1,
+     "activeEstMin": 30,
+     "byStatus": {
+      "active": 1,
+      "cancelled": 0
+     }
+    },
+    "2027-01-01": {
+     "activeBookings": 0,
+     "activeEstMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-02": {
+     "activeBookings": 1,
+     "activeEstMin": 30,
+     "byStatus": {
+      "active": 1,
+      "cancelled": 0
+     }
+    },
+    "2027-01-03": {
+     "activeBookings": 0,
+     "activeEstMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    }
+   },
+   "South Charlotte": {
+    "2026-12-28": {
+     "activeBookings": 8,
+     "activeEstMin": 366,
+     "byStatus": {
+      "active": 8,
+      "cancelled": 1
+     }
+    },
+    "2026-12-29": {
+     "activeBookings": 7,
+     "activeEstMin": 354,
+     "byStatus": {
+      "active": 7,
+      "cancelled": 0
+     }
+    },
+    "2026-12-30": {
+     "activeBookings": 6,
+     "activeEstMin": 438,
+     "byStatus": {
+      "active": 6,
+      "cancelled": 0
+     }
+    },
+    "2026-12-31": {
+     "activeBookings": 7,
+     "activeEstMin": 318,
+     "byStatus": {
+      "active": 7,
+      "cancelled": 0
+     }
+    },
+    "2027-01-01": {
+     "activeBookings": 1,
+     "activeEstMin": 30,
+     "byStatus": {
+      "active": 1,
+      "cancelled": 0
+     }
+    },
+    "2027-01-02": {
+     "activeBookings": 5,
+     "activeEstMin": 126,
+     "byStatus": {
+      "active": 5,
+      "cancelled": 0
+     }
+    },
+    "2027-01-03": {
+     "activeBookings": 1,
+     "activeEstMin": 90,
+     "byStatus": {
+      "active": 1,
+      "cancelled": 0
+     }
+    }
+   },
    "West Nashville": {
     "2026-12-28": {
      "activeBookings": 1,
@@ -3772,11 +3834,11 @@
      }
     },
     "2026-12-30": {
-     "activeBookings": 6,
-     "activeEstMin": 264,
+     "activeBookings": 5,
+     "activeEstMin": 216,
      "byStatus": {
-      "active": 6,
-      "cancelled": 1
+      "active": 5,
+      "cancelled": 2
      }
     },
     "2026-12-31": {
@@ -3808,64 +3870,6 @@
      "activeEstMin": 78,
      "byStatus": {
       "active": 3,
-      "cancelled": 0
-     }
-    }
-   },
-   "South Charlotte": {
-    "2026-12-28": {
-     "activeBookings": 9,
-     "activeEstMin": 396,
-     "byStatus": {
-      "active": 9,
-      "cancelled": 0
-     }
-    },
-    "2026-12-29": {
-     "activeBookings": 7,
-     "activeEstMin": 354,
-     "byStatus": {
-      "active": 7,
-      "cancelled": 0
-     }
-    },
-    "2026-12-30": {
-     "activeBookings": 4,
-     "activeEstMin": 390,
-     "byStatus": {
-      "active": 4,
-      "cancelled": 0
-     }
-    },
-    "2026-12-31": {
-     "activeBookings": 5,
-     "activeEstMin": 228,
-     "byStatus": {
-      "active": 5,
-      "cancelled": 0
-     }
-    },
-    "2027-01-01": {
-     "activeBookings": 1,
-     "activeEstMin": 30,
-     "byStatus": {
-      "active": 1,
-      "cancelled": 0
-     }
-    },
-    "2027-01-02": {
-     "activeBookings": 4,
-     "activeEstMin": 96,
-     "byStatus": {
-      "active": 4,
-      "cancelled": 0
-     }
-    },
-    "2027-01-03": {
-     "activeBookings": 1,
-     "activeEstMin": 90,
-     "byStatus": {
-      "active": 1,
       "cancelled": 0
      }
     }
@@ -3960,14 +3964,14 @@
    },
    "Stone Mountain": {
     "2026-12-28": {
-     "jobs": 5,
-     "laborMinutes": 185,
-     "completedJobs": 4,
-     "completedMinutes": 108,
+     "jobs": 2,
+     "laborMinutes": 95,
+     "completedJobs": 7,
+     "completedMinutes": 186,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 5,
-      "completed": 4,
+      "active": 2,
+      "completed": 7,
       "cancelled": 0
      }
     },
@@ -3984,14 +3988,14 @@
      }
     },
     "2026-12-30": {
-     "jobs": 1,
-     "laborMinutes": 20,
-     "completedJobs": 0,
-     "completedMinutes": 0,
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 1,
+     "completedMinutes": 20,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 1,
-      "completed": 0,
+      "active": 0,
+      "completed": 1,
       "cancelled": 0
      }
     },
@@ -4218,26 +4222,26 @@
    },
    "Marietta": {
     "2026-12-28": {
-     "jobs": 9,
-     "laborMinutes": 402,
-     "completedJobs": 3,
-     "completedMinutes": 90,
+     "jobs": 7,
+     "laborMinutes": 306,
+     "completedJobs": 5,
+     "completedMinutes": 186,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 9,
-      "completed": 3,
+      "active": 7,
+      "completed": 5,
       "cancelled": 1
      }
     },
     "2026-12-29": {
-     "jobs": 7,
-     "laborMinutes": 336,
-     "completedJobs": 9,
-     "completedMinutes": 342,
+     "jobs": 10,
+     "laborMinutes": 432,
+     "completedJobs": 11,
+     "completedMinutes": 420,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 7,
-      "completed": 9,
+      "active": 10,
+      "completed": 11,
       "cancelled": 0
      }
     },
@@ -4286,92 +4290,6 @@
      "byStatus": {
       "active": 0,
       "completed": 1,
-      "cancelled": 0
-     }
-    },
-    "2027-01-03": {
-     "jobs": 0,
-     "laborMinutes": 0,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 0,
-      "completed": 0,
-      "cancelled": 0
-     }
-    }
-   },
-   "Richmond": {
-    "2026-12-28": {
-     "jobs": 0,
-     "laborMinutes": 0,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 0,
-      "completed": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-29": {
-     "jobs": 0,
-     "laborMinutes": 0,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 0,
-      "completed": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-30": {
-     "jobs": 0,
-     "laborMinutes": 0,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 0,
-      "completed": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-31": {
-     "jobs": 0,
-     "laborMinutes": 0,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 0,
-      "completed": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-01": {
-     "jobs": 0,
-     "laborMinutes": 0,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 0,
-      "completed": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-02": {
-     "jobs": 0,
-     "laborMinutes": 0,
-     "completedJobs": 0,
-     "completedMinutes": 0,
-     "infleetJobs": 0,
-     "byStatus": {
-      "active": 0,
-      "completed": 0,
       "cancelled": 0
      }
     },
@@ -4490,23 +4408,23 @@
     "2026-12-29": {
      "jobs": 0,
      "laborMinutes": 0,
-     "completedJobs": 4,
-     "completedMinutes": 120,
+     "completedJobs": 6,
+     "completedMinutes": 240,
      "infleetJobs": 0,
      "byStatus": {
       "active": 0,
-      "completed": 4,
+      "completed": 6,
       "cancelled": 0
      }
     },
     "2026-12-30": {
-     "jobs": 0,
-     "laborMinutes": 0,
+     "jobs": 1,
+     "laborMinutes": 48,
      "completedJobs": 0,
      "completedMinutes": 0,
      "infleetJobs": 0,
      "byStatus": {
-      "active": 0,
+      "active": 1,
       "completed": 0,
       "cancelled": 0
      }
@@ -4646,7 +4564,7 @@
      }
     }
    },
-   "West Nashville": {
+   "Richmond": {
     "2026-12-28": {
      "jobs": 0,
      "laborMinutes": 0,
@@ -4733,6 +4651,92 @@
     }
    },
    "South Charlotte": {
+    "2026-12-28": {
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 0,
+      "completed": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-29": {
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 0,
+      "completed": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-30": {
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 0,
+      "completed": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-31": {
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 0,
+      "completed": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-01": {
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 0,
+      "completed": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-02": {
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 0,
+      "completed": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-03": {
+     "jobs": 0,
+     "laborMinutes": 0,
+     "completedJobs": 0,
+     "completedMinutes": 0,
+     "infleetJobs": 0,
+     "byStatus": {
+      "active": 0,
+      "completed": 0,
+      "cancelled": 0
+     }
+    }
+   },
+   "West Nashville": {
     "2026-12-28": {
      "jobs": 0,
      "laborMinutes": 0,
@@ -5027,19 +5031,19 @@
     },
     "2026-12-29": {
      "bookings": 3,
-     "remainingMin": 84,
-     "bookedMin": 84,
+     "remainingMin": 102,
+     "bookedMin": 102,
      "byStatus": {
       "active": 3,
       "cancelled": 2
      }
     },
     "2026-12-30": {
-     "bookings": 1,
-     "remainingMin": 30,
-     "bookedMin": 30,
+     "bookings": 2,
+     "remainingMin": 48,
+     "bookedMin": 48,
      "byStatus": {
-      "active": 1,
+      "active": 2,
       "cancelled": 0
      }
     },
@@ -5123,71 +5127,6 @@
      "bookedMin": 0,
      "byStatus": {
       "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-02": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-03": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    }
-   },
-   "Richmond": {
-    "2026-12-28": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-29": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-30": {
-     "bookings": 2,
-     "remainingMin": 36,
-     "bookedMin": 36,
-     "byStatus": {
-      "active": 2,
-      "cancelled": 0
-     }
-    },
-    "2026-12-31": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-01": {
-     "bookings": 2,
-     "remainingMin": 90,
-     "bookedMin": 90,
-     "byStatus": {
-      "active": 2,
       "cancelled": 0
      }
     },
@@ -5360,9 +5299,139 @@
      }
     },
     "2026-12-30": {
+     "bookings": 2,
+     "remainingMin": 96,
+     "bookedMin": 96,
+     "byStatus": {
+      "active": 2,
+      "cancelled": 0
+     }
+    },
+    "2026-12-31": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-01": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-02": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-03": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    }
+   },
+   "Richmond": {
+    "2026-12-28": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-29": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-30": {
+     "bookings": 2,
+     "remainingMin": 36,
+     "bookedMin": 36,
+     "byStatus": {
+      "active": 2,
+      "cancelled": 0
+     }
+    },
+    "2026-12-31": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-01": {
+     "bookings": 2,
+     "remainingMin": 90,
+     "bookedMin": 90,
+     "byStatus": {
+      "active": 2,
+      "cancelled": 0
+     }
+    },
+    "2027-01-02": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2027-01-03": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    }
+   },
+   "South Charlotte": {
+    "2026-12-28": {
      "bookings": 1,
-     "remainingMin": 60,
-     "bookedMin": 60,
+     "remainingMin": 18,
+     "bookedMin": 18,
+     "byStatus": {
+      "active": 1,
+      "cancelled": 0
+     }
+    },
+    "2026-12-29": {
+     "bookings": 0,
+     "remainingMin": 0,
+     "bookedMin": 0,
+     "byStatus": {
+      "active": 0,
+      "cancelled": 0
+     }
+    },
+    "2026-12-30": {
+     "bookings": 1,
+     "remainingMin": 18,
+     "bookedMin": 18,
      "byStatus": {
       "active": 1,
       "cancelled": 0
@@ -5469,71 +5538,6 @@
       "cancelled": 0
      }
     }
-   },
-   "South Charlotte": {
-    "2026-12-28": {
-     "bookings": 1,
-     "remainingMin": 18,
-     "bookedMin": 18,
-     "byStatus": {
-      "active": 1,
-      "cancelled": 0
-     }
-    },
-    "2026-12-29": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-30": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2026-12-31": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-01": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-02": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    },
-    "2027-01-03": {
-     "bookings": 0,
-     "remainingMin": 0,
-     "bookedMin": 0,
-     "byStatus": {
-      "active": 0,
-      "cancelled": 0
-     }
-    }
    }
   },
   "serviceCapacity": {
@@ -5544,7 +5548,7 @@
      "2026-12-28": {
       "totalAllocatedMin": 3024,
       "totalBookedMin": 2076,
-      "totalLedgerBookedMin": 2076,
+      "totalLedgerBookedMin": 2166,
       "byBucket": {
        "orders": {
         "jobs": 14,
@@ -5556,13 +5560,13 @@
         "jobs": 9,
         "allocatedMin": 605,
         "bookedMin": 498,
-        "ledgerBookedMin": 498
+        "ledgerBookedMin": 558
        },
        "unassignedService": {
         "jobs": 6,
         "allocatedMin": 1512,
         "bookedMin": 666,
-        "ledgerBookedMin": 666
+        "ledgerBookedMin": 696
        }
       }
      },
@@ -5720,8 +5724,8 @@
     "Stone Mountain": {
      "2026-12-28": {
       "totalAllocatedMin": 6746,
-      "totalBookedMin": 2321,
-      "totalLedgerBookedMin": 2241,
+      "totalBookedMin": 2201,
+      "totalLedgerBookedMin": 2121,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -5730,16 +5734,16 @@
         "ledgerBookedMin": 144
        },
        "onFlexService": {
-        "jobs": 33,
+        "jobs": 32,
         "allocatedMin": 3238,
-        "bookedMin": 1992,
-        "ledgerBookedMin": 1932
+        "bookedMin": 1962,
+        "ledgerBookedMin": 1902
        },
        "unassignedService": {
-        "jobs": 5,
+        "jobs": 2,
         "allocatedMin": 1484,
-        "bookedMin": 185,
-        "ledgerBookedMin": 165
+        "bookedMin": 95,
+        "ledgerBookedMin": 75
        }
       }
      },
@@ -5770,8 +5774,8 @@
      },
      "2026-12-30": {
       "totalAllocatedMin": 7160,
-      "totalBookedMin": 488,
-      "totalLedgerBookedMin": 438,
+      "totalBookedMin": 558,
+      "totalLedgerBookedMin": 528,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -5780,23 +5784,23 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 9,
+        "jobs": 10,
         "allocatedMin": 3437,
-        "bookedMin": 468,
-        "ledgerBookedMin": 438
+        "bookedMin": 558,
+        "ledgerBookedMin": 528
        },
        "unassignedService": {
-        "jobs": 1,
+        "jobs": 0,
         "allocatedMin": 1575,
-        "bookedMin": 20,
+        "bookedMin": 0,
         "ledgerBookedMin": 0
        }
       }
      },
      "2026-12-31": {
       "totalAllocatedMin": 5837,
-      "totalBookedMin": 498,
-      "totalLedgerBookedMin": 438,
+      "totalBookedMin": 528,
+      "totalLedgerBookedMin": 468,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -5805,10 +5809,10 @@
         "ledgerBookedMin": 18
        },
        "onFlexService": {
-        "jobs": 9,
+        "jobs": 10,
         "allocatedMin": 2802,
-        "bookedMin": 480,
-        "ledgerBookedMin": 420
+        "bookedMin": 510,
+        "ledgerBookedMin": 450
        },
        "unassignedService": {
         "jobs": 0,
@@ -5820,8 +5824,8 @@
      },
      "2027-01-01": {
       "totalAllocatedMin": 7560,
-      "totalBookedMin": 198,
-      "totalLedgerBookedMin": 168,
+      "totalBookedMin": 318,
+      "totalLedgerBookedMin": 288,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -5830,10 +5834,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 4,
+        "jobs": 6,
         "allocatedMin": 3629,
-        "bookedMin": 198,
-        "ledgerBookedMin": 168
+        "bookedMin": 318,
+        "ledgerBookedMin": 288
        },
        "unassignedService": {
         "jobs": 0,
@@ -6047,8 +6051,8 @@
      },
      "2027-01-03": {
       "totalAllocatedMin": 1529,
-      "totalBookedMin": 240,
-      "totalLedgerBookedMin": 240,
+      "totalBookedMin": 258,
+      "totalLedgerBookedMin": 258,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6057,10 +6061,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 3,
+        "jobs": 4,
         "allocatedMin": 734,
-        "bookedMin": 240,
-        "ledgerBookedMin": 240
+        "bookedMin": 258,
+        "ledgerBookedMin": 258
        },
        "unassignedService": {
         "jobs": 0,
@@ -6074,8 +6078,8 @@
     "San Jose": {
      "2026-12-28": {
       "totalAllocatedMin": 1809,
-      "totalBookedMin": 180,
-      "totalLedgerBookedMin": 120,
+      "totalBookedMin": 240,
+      "totalLedgerBookedMin": 180,
       "byBucket": {
        "orders": {
         "jobs": 3,
@@ -6084,10 +6088,10 @@
         "ledgerBookedMin": 90
        },
        "onFlexService": {
-        "jobs": 2,
+        "jobs": 3,
         "allocatedMin": 868,
-        "bookedMin": 90,
-        "ledgerBookedMin": 30
+        "bookedMin": 150,
+        "ledgerBookedMin": 90
        },
        "unassignedService": {
         "jobs": 0,
@@ -6099,14 +6103,14 @@
      },
      "2026-12-29": {
       "totalAllocatedMin": 2214,
-      "totalBookedMin": 84,
-      "totalLedgerBookedMin": 84,
+      "totalBookedMin": 102,
+      "totalLedgerBookedMin": 102,
       "byBucket": {
        "orders": {
         "jobs": 3,
         "allocatedMin": 664,
-        "bookedMin": 84,
-        "ledgerBookedMin": 84
+        "bookedMin": 102,
+        "ledgerBookedMin": 102
        },
        "onFlexService": {
         "jobs": 0,
@@ -6124,14 +6128,14 @@
      },
      "2026-12-30": {
       "totalAllocatedMin": 2214,
-      "totalBookedMin": 30,
-      "totalLedgerBookedMin": 30,
+      "totalBookedMin": 48,
+      "totalLedgerBookedMin": 48,
       "byBucket": {
        "orders": {
-        "jobs": 1,
+        "jobs": 2,
         "allocatedMin": 664,
-        "bookedMin": 30,
-        "ledgerBookedMin": 30
+        "bookedMin": 48,
+        "ledgerBookedMin": 48
        },
        "onFlexService": {
         "jobs": 0,
@@ -6251,8 +6255,8 @@
     "Marietta": {
      "2026-12-28": {
       "totalAllocatedMin": 1824,
-      "totalBookedMin": 1494,
-      "totalLedgerBookedMin": 1494,
+      "totalBookedMin": 1398,
+      "totalLedgerBookedMin": 1398,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6267,17 +6271,17 @@
         "ledgerBookedMin": 1092
        },
        "unassignedService": {
-        "jobs": 9,
+        "jobs": 7,
         "allocatedMin": 401,
-        "bookedMin": 402,
-        "ledgerBookedMin": 402
+        "bookedMin": 306,
+        "ledgerBookedMin": 306
        }
       }
      },
      "2026-12-29": {
       "totalAllocatedMin": 3562,
-      "totalBookedMin": 1440,
-      "totalLedgerBookedMin": 1440,
+      "totalBookedMin": 1566,
+      "totalLedgerBookedMin": 1536,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -6286,23 +6290,23 @@
         "ledgerBookedMin": 18
        },
        "onFlexService": {
-        "jobs": 20,
+        "jobs": 21,
         "allocatedMin": 2244,
-        "bookedMin": 1086,
-        "ledgerBookedMin": 1086
+        "bookedMin": 1116,
+        "ledgerBookedMin": 1116
        },
        "unassignedService": {
-        "jobs": 7,
+        "jobs": 10,
         "allocatedMin": 784,
-        "bookedMin": 336,
-        "ledgerBookedMin": 336
+        "bookedMin": 432,
+        "ledgerBookedMin": 402
        }
       }
      },
      "2026-12-30": {
       "totalAllocatedMin": 3533,
       "totalBookedMin": 1194,
-      "totalLedgerBookedMin": 1194,
+      "totalLedgerBookedMin": 1164,
       "byBucket": {
        "orders": {
         "jobs": 1,
@@ -6320,7 +6324,7 @@
         "jobs": 2,
         "allocatedMin": 777,
         "bookedMin": 78,
-        "ledgerBookedMin": 78
+        "ledgerBookedMin": 48
        }
       }
      },
@@ -6351,8 +6355,8 @@
      },
      "2027-01-01": {
       "totalAllocatedMin": 1824,
-      "totalBookedMin": 774,
-      "totalLedgerBookedMin": 774,
+      "totalBookedMin": 864,
+      "totalLedgerBookedMin": 864,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6361,10 +6365,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 11,
+        "jobs": 13,
         "allocatedMin": 1149,
-        "bookedMin": 774,
-        "ledgerBookedMin": 774
+        "bookedMin": 864,
+        "ledgerBookedMin": 864
        },
        "unassignedService": {
         "jobs": 0,
@@ -6425,11 +6429,374 @@
       }
      }
     },
+    "El Monte": {
+     "2026-12-28": null,
+     "2026-12-29": null,
+     "2026-12-30": null,
+     "2026-12-31": null,
+     "2027-01-01": null,
+     "2027-01-02": null,
+     "2027-01-03": null
+    },
+    "Morrow": {
+     "2026-12-28": {
+      "totalAllocatedMin": 913,
+      "totalBookedMin": 480,
+      "totalLedgerBookedMin": 480,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 137,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 9,
+        "allocatedMin": 575,
+        "bookedMin": 330,
+        "ledgerBookedMin": 330
+       },
+       "unassignedService": {
+        "jobs": 2,
+        "allocatedMin": 201,
+        "bookedMin": 150,
+        "ledgerBookedMin": 150
+       }
+      }
+     },
+     "2026-12-29": {
+      "totalAllocatedMin": 2064,
+      "totalBookedMin": 1014,
+      "totalLedgerBookedMin": 954,
+      "byBucket": {
+       "orders": {
+        "jobs": 2,
+        "allocatedMin": 310,
+        "bookedMin": 96,
+        "ledgerBookedMin": 96
+       },
+       "onFlexService": {
+        "jobs": 18,
+        "allocatedMin": 1300,
+        "bookedMin": 918,
+        "ledgerBookedMin": 858
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 454,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2026-12-30": {
+      "totalAllocatedMin": 1680,
+      "totalBookedMin": 1134,
+      "totalLedgerBookedMin": 996,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 252,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 18,
+        "allocatedMin": 1058,
+        "bookedMin": 1086,
+        "ledgerBookedMin": 996
+       },
+       "unassignedService": {
+        "jobs": 1,
+        "allocatedMin": 370,
+        "bookedMin": 48,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2026-12-31": {
+      "totalAllocatedMin": 1295,
+      "totalBookedMin": 840,
+      "totalLedgerBookedMin": 810,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 194,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 18,
+        "allocatedMin": 816,
+        "bookedMin": 840,
+        "ledgerBookedMin": 810
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 285,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-01": {
+      "totalAllocatedMin": 913,
+      "totalBookedMin": 534,
+      "totalLedgerBookedMin": 534,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 137,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 12,
+        "allocatedMin": 575,
+        "bookedMin": 534,
+        "ledgerBookedMin": 534
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 201,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-02": {
+      "totalAllocatedMin": 960,
+      "totalBookedMin": 594,
+      "totalLedgerBookedMin": 594,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 144,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 12,
+        "allocatedMin": 605,
+        "bookedMin": 594,
+        "ledgerBookedMin": 594
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 211,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-03": {
+      "totalAllocatedMin": 576,
+      "totalBookedMin": 360,
+      "totalLedgerBookedMin": 360,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 86,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 5,
+        "allocatedMin": 363,
+        "bookedMin": 360,
+        "ledgerBookedMin": 360
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 127,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     }
+    },
+    "Dallas": {
+     "2026-12-28": {
+      "totalAllocatedMin": 882,
+      "totalBookedMin": 90,
+      "totalLedgerBookedMin": 90,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 265,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 2,
+        "allocatedMin": 423,
+        "bookedMin": 90,
+        "ledgerBookedMin": 90
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 194,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2026-12-29": {
+      "totalAllocatedMin": 1353,
+      "totalBookedMin": 78,
+      "totalLedgerBookedMin": 48,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 406,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 1,
+        "allocatedMin": 649,
+        "bookedMin": 78,
+        "ledgerBookedMin": 48
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 298,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2026-12-30": {
+      "totalAllocatedMin": 1353,
+      "totalBookedMin": 96,
+      "totalLedgerBookedMin": 96,
+      "byBucket": {
+       "orders": {
+        "jobs": 2,
+        "allocatedMin": 406,
+        "bookedMin": 96,
+        "ledgerBookedMin": 96
+       },
+       "onFlexService": {
+        "jobs": 0,
+        "allocatedMin": 649,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 298,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2026-12-31": {
+      "totalAllocatedMin": 1353,
+      "totalBookedMin": 30,
+      "totalLedgerBookedMin": 30,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 406,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 1,
+        "allocatedMin": 649,
+        "bookedMin": 30,
+        "ledgerBookedMin": 30
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 298,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-01": {
+      "totalAllocatedMin": 882,
+      "totalBookedMin": 0,
+      "totalLedgerBookedMin": 0,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 265,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 0,
+        "allocatedMin": 423,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 194,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-02": {
+      "totalAllocatedMin": 412,
+      "totalBookedMin": 0,
+      "totalLedgerBookedMin": 0,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 123,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 0,
+        "allocatedMin": 198,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 91,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-03": {
+      "totalAllocatedMin": 412,
+      "totalBookedMin": 30,
+      "totalLedgerBookedMin": 30,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 123,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 1,
+        "allocatedMin": 198,
+        "bookedMin": 30,
+        "ledgerBookedMin": 30
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 91,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     }
+    },
     "Richmond": {
      "2026-12-28": {
       "totalAllocatedMin": 729,
-      "totalBookedMin": 126,
-      "totalLedgerBookedMin": 126,
+      "totalBookedMin": 156,
+      "totalLedgerBookedMin": 186,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6438,10 +6805,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 3,
+        "jobs": 4,
         "allocatedMin": 350,
-        "bookedMin": 126,
-        "ledgerBookedMin": 126
+        "bookedMin": 156,
+        "ledgerBookedMin": 186
        },
        "unassignedService": {
         "jobs": 0,
@@ -6453,7 +6820,7 @@
      },
      "2026-12-29": {
       "totalAllocatedMin": 1187,
-      "totalBookedMin": 0,
+      "totalBookedMin": 30,
       "totalLedgerBookedMin": 0,
       "byBucket": {
        "orders": {
@@ -6463,9 +6830,9 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 0,
+        "jobs": 1,
         "allocatedMin": 570,
-        "bookedMin": 0,
+        "bookedMin": 30,
         "ledgerBookedMin": 0
        },
        "unassignedService": {
@@ -6602,70 +6969,161 @@
       }
      }
     },
-    "El Monte": {
-     "2026-12-28": null,
-     "2026-12-29": null,
-     "2026-12-30": null,
-     "2026-12-31": null,
-     "2027-01-01": null,
-     "2027-01-02": null,
-     "2027-01-03": null
-    },
-    "Morrow": {
+    "South Charlotte": {
      "2026-12-28": {
-      "totalAllocatedMin": 913,
-      "totalBookedMin": 510,
-      "totalLedgerBookedMin": 510,
+      "totalAllocatedMin": 840,
+      "totalBookedMin": 384,
+      "totalLedgerBookedMin": 384,
       "byBucket": {
        "orders": {
-        "jobs": 0,
-        "allocatedMin": 137,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
+        "jobs": 1,
+        "allocatedMin": 252,
+        "bookedMin": 18,
+        "ledgerBookedMin": 18
        },
        "onFlexService": {
-        "jobs": 10,
-        "allocatedMin": 575,
-        "bookedMin": 360,
-        "ledgerBookedMin": 360
+        "jobs": 8,
+        "allocatedMin": 403,
+        "bookedMin": 366,
+        "ledgerBookedMin": 366
        },
        "unassignedService": {
-        "jobs": 2,
-        "allocatedMin": 201,
-        "bookedMin": 150,
-        "ledgerBookedMin": 150
+        "jobs": 0,
+        "allocatedMin": 185,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
        }
       }
      },
      "2026-12-29": {
-      "totalAllocatedMin": 2064,
-      "totalBookedMin": 1014,
-      "totalLedgerBookedMin": 984,
+      "totalAllocatedMin": 744,
+      "totalBookedMin": 354,
+      "totalLedgerBookedMin": 354,
       "byBucket": {
        "orders": {
-        "jobs": 2,
-        "allocatedMin": 310,
-        "bookedMin": 96,
-        "ledgerBookedMin": 96
+        "jobs": 0,
+        "allocatedMin": 223,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 18,
-        "allocatedMin": 1300,
-        "bookedMin": 918,
-        "ledgerBookedMin": 858
+        "jobs": 7,
+        "allocatedMin": 357,
+        "bookedMin": 354,
+        "ledgerBookedMin": 354
        },
        "unassignedService": {
         "jobs": 0,
-        "allocatedMin": 454,
+        "allocatedMin": 164,
         "bookedMin": 0,
-        "ledgerBookedMin": 30
+        "ledgerBookedMin": 0
        }
       }
      },
      "2026-12-30": {
-      "totalAllocatedMin": 1680,
-      "totalBookedMin": 1086,
-      "totalLedgerBookedMin": 996,
+      "totalAllocatedMin": 864,
+      "totalBookedMin": 456,
+      "totalLedgerBookedMin": 426,
+      "byBucket": {
+       "orders": {
+        "jobs": 1,
+        "allocatedMin": 259,
+        "bookedMin": 18,
+        "ledgerBookedMin": 18
+       },
+       "onFlexService": {
+        "jobs": 6,
+        "allocatedMin": 415,
+        "bookedMin": 438,
+        "ledgerBookedMin": 408
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 190,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2026-12-31": {
+      "totalAllocatedMin": 864,
+      "totalBookedMin": 318,
+      "totalLedgerBookedMin": 318,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 259,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 7,
+        "allocatedMin": 415,
+        "bookedMin": 318,
+        "ledgerBookedMin": 318
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 190,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-01": {
+      "totalAllocatedMin": 432,
+      "totalBookedMin": 30,
+      "totalLedgerBookedMin": 30,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 130,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 1,
+        "allocatedMin": 207,
+        "bookedMin": 30,
+        "ledgerBookedMin": 30
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 95,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-02": {
+      "totalAllocatedMin": 792,
+      "totalBookedMin": 126,
+      "totalLedgerBookedMin": 126,
+      "byBucket": {
+       "orders": {
+        "jobs": 0,
+        "allocatedMin": 238,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       },
+       "onFlexService": {
+        "jobs": 5,
+        "allocatedMin": 380,
+        "bookedMin": 126,
+        "ledgerBookedMin": 126
+       },
+       "unassignedService": {
+        "jobs": 0,
+        "allocatedMin": 174,
+        "bookedMin": 0,
+        "ledgerBookedMin": 0
+       }
+      }
+     },
+     "2027-01-03": {
+      "totalAllocatedMin": 840,
+      "totalBookedMin": 90,
+      "totalLedgerBookedMin": 90,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -6674,291 +7132,14 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 18,
-        "allocatedMin": 1058,
-        "bookedMin": 1086,
-        "ledgerBookedMin": 996
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 370,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2026-12-31": {
-      "totalAllocatedMin": 1295,
-      "totalBookedMin": 840,
-      "totalLedgerBookedMin": 810,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 194,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 18,
-        "allocatedMin": 816,
-        "bookedMin": 840,
-        "ledgerBookedMin": 810
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 285,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-01": {
-      "totalAllocatedMin": 913,
-      "totalBookedMin": 564,
-      "totalLedgerBookedMin": 564,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 137,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 10,
-        "allocatedMin": 575,
-        "bookedMin": 564,
-        "ledgerBookedMin": 564
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 201,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-02": {
-      "totalAllocatedMin": 960,
-      "totalBookedMin": 594,
-      "totalLedgerBookedMin": 594,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 144,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 12,
-        "allocatedMin": 605,
-        "bookedMin": 594,
-        "ledgerBookedMin": 594
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 211,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-03": {
-      "totalAllocatedMin": 576,
-      "totalBookedMin": 360,
-      "totalLedgerBookedMin": 360,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 86,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 5,
-        "allocatedMin": 363,
-        "bookedMin": 360,
-        "ledgerBookedMin": 360
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 127,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     }
-    },
-    "Dallas": {
-     "2026-12-28": {
-      "totalAllocatedMin": 882,
-      "totalBookedMin": 90,
-      "totalLedgerBookedMin": 90,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 265,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 2,
-        "allocatedMin": 423,
+        "jobs": 1,
+        "allocatedMin": 403,
         "bookedMin": 90,
         "ledgerBookedMin": 90
        },
        "unassignedService": {
         "jobs": 0,
-        "allocatedMin": 194,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2026-12-29": {
-      "totalAllocatedMin": 1353,
-      "totalBookedMin": 78,
-      "totalLedgerBookedMin": 48,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 406,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 1,
-        "allocatedMin": 649,
-        "bookedMin": 78,
-        "ledgerBookedMin": 48
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 298,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2026-12-30": {
-      "totalAllocatedMin": 1353,
-      "totalBookedMin": 60,
-      "totalLedgerBookedMin": 60,
-      "byBucket": {
-       "orders": {
-        "jobs": 1,
-        "allocatedMin": 406,
-        "bookedMin": 60,
-        "ledgerBookedMin": 60
-       },
-       "onFlexService": {
-        "jobs": 0,
-        "allocatedMin": 649,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 298,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2026-12-31": {
-      "totalAllocatedMin": 1353,
-      "totalBookedMin": 30,
-      "totalLedgerBookedMin": 30,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 406,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 1,
-        "allocatedMin": 649,
-        "bookedMin": 30,
-        "ledgerBookedMin": 30
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 298,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-01": {
-      "totalAllocatedMin": 882,
-      "totalBookedMin": 0,
-      "totalLedgerBookedMin": 0,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 265,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 0,
-        "allocatedMin": 423,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 194,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-02": {
-      "totalAllocatedMin": 412,
-      "totalBookedMin": 0,
-      "totalLedgerBookedMin": 0,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 123,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 0,
-        "allocatedMin": 198,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 91,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-03": {
-      "totalAllocatedMin": 412,
-      "totalBookedMin": 30,
-      "totalLedgerBookedMin": 0,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 123,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 1,
-        "allocatedMin": 198,
-        "bookedMin": 30,
-        "ledgerBookedMin": 0
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 91,
+        "allocatedMin": 185,
         "bookedMin": 0,
         "ledgerBookedMin": 0
        }
@@ -7018,8 +7199,8 @@
      },
      "2026-12-30": {
       "totalAllocatedMin": 576,
-      "totalBookedMin": 264,
-      "totalLedgerBookedMin": 264,
+      "totalBookedMin": 216,
+      "totalLedgerBookedMin": 216,
       "byBucket": {
        "orders": {
         "jobs": 0,
@@ -7028,10 +7209,10 @@
         "ledgerBookedMin": 0
        },
        "onFlexService": {
-        "jobs": 6,
+        "jobs": 5,
         "allocatedMin": 276,
-        "bookedMin": 264,
-        "ledgerBookedMin": 264
+        "bookedMin": 216,
+        "ledgerBookedMin": 216
        },
        "unassignedService": {
         "jobs": 0,
@@ -7141,183 +7322,6 @@
        }
       }
      }
-    },
-    "South Charlotte": {
-     "2026-12-28": {
-      "totalAllocatedMin": 840,
-      "totalBookedMin": 414,
-      "totalLedgerBookedMin": 414,
-      "byBucket": {
-       "orders": {
-        "jobs": 1,
-        "allocatedMin": 252,
-        "bookedMin": 18,
-        "ledgerBookedMin": 18
-       },
-       "onFlexService": {
-        "jobs": 9,
-        "allocatedMin": 403,
-        "bookedMin": 396,
-        "ledgerBookedMin": 396
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 185,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2026-12-29": {
-      "totalAllocatedMin": 744,
-      "totalBookedMin": 354,
-      "totalLedgerBookedMin": 354,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 223,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 7,
-        "allocatedMin": 357,
-        "bookedMin": 354,
-        "ledgerBookedMin": 354
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 164,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2026-12-30": {
-      "totalAllocatedMin": 864,
-      "totalBookedMin": 390,
-      "totalLedgerBookedMin": 360,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 259,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 4,
-        "allocatedMin": 415,
-        "bookedMin": 390,
-        "ledgerBookedMin": 360
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 190,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2026-12-31": {
-      "totalAllocatedMin": 864,
-      "totalBookedMin": 228,
-      "totalLedgerBookedMin": 228,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 259,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 5,
-        "allocatedMin": 415,
-        "bookedMin": 228,
-        "ledgerBookedMin": 228
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 190,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-01": {
-      "totalAllocatedMin": 432,
-      "totalBookedMin": 30,
-      "totalLedgerBookedMin": 30,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 130,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 1,
-        "allocatedMin": 207,
-        "bookedMin": 30,
-        "ledgerBookedMin": 30
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 95,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-02": {
-      "totalAllocatedMin": 792,
-      "totalBookedMin": 96,
-      "totalLedgerBookedMin": 96,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 238,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 4,
-        "allocatedMin": 380,
-        "bookedMin": 96,
-        "ledgerBookedMin": 96
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 174,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     },
-     "2027-01-03": {
-      "totalAllocatedMin": 840,
-      "totalBookedMin": 90,
-      "totalLedgerBookedMin": 90,
-      "byBucket": {
-       "orders": {
-        "jobs": 0,
-        "allocatedMin": 252,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       },
-       "onFlexService": {
-        "jobs": 1,
-        "allocatedMin": 403,
-        "bookedMin": 90,
-        "ledgerBookedMin": 90
-       },
-       "unassignedService": {
-        "jobs": 0,
-        "allocatedMin": 185,
-        "bookedMin": 0,
-        "ledgerBookedMin": 0
-       }
-      }
-     }
     }
    }
   }
@@ -7325,16 +7329,16 @@
  "config": {
   "repossessions": {
    "New England": 2.5333,
-   "Stone Mountain": 3.4395,
+   "Stone Mountain": 3.445,
    "Larchmont": 0.8111,
    "San Jose": 0.5889,
-   "Marietta": 1.98,
-   "Richmond": 0.4444,
-   "El Monte": 0.5,
-   "Morrow": 1.3916,
+   "Marietta": 1.9766,
+   "El Monte": 0.5111,
+   "Morrow": 1.4006,
    "Dallas": 0.5333,
-   "West Nashville": 0.7889,
-   "South Charlotte": 0.8444
+   "Richmond": 0.4444,
+   "South Charlotte": 0.8444,
+   "West Nashville": 0.7889
   },
   "infleets": {
    "source": "Kevin Zheng's Infleet Forecast dashboard",
@@ -7524,14 +7528,6 @@
       "Marietta - 1431 Cobb Pkwy SE"
      ]
     },
-    "Richmond": {
-     "pickupSwap": 19,
-     "delivery": 2,
-     "service": 5,
-     "lots": [
-      "Richmond - 3230 Auto Plaza Suite A"
-     ]
-    },
     "El Monte": {
      "pickupSwap": 25,
      "delivery": null,
@@ -7556,12 +7552,12 @@
       "Dallas - 39550 Lyndon B Johnson Fwy"
      ]
     },
-    "West Nashville": {
-     "pickupSwap": 13,
-     "delivery": 14,
-     "service": 7,
+    "Richmond": {
+     "pickupSwap": 19,
+     "delivery": 2,
+     "service": 5,
      "lots": [
-      "West Nashville - 7008 Westbelt Dr"
+      "Richmond - 3230 Auto Plaza Suite A"
      ]
     },
     "South Charlotte": {
@@ -7570,6 +7566,14 @@
      "service": 11,
      "lots": [
       "South Charlotte - 8525 South Blvd."
+     ]
+    },
+    "West Nashville": {
+     "pickupSwap": 13,
+     "delivery": 14,
+     "service": 7,
+     "lots": [
+      "West Nashville - 7008 Westbelt Dr"
      ]
     }
    },
